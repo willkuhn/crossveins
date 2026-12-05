@@ -1,0 +1,64 @@
+---
+layout: default
+title: Will Kuhn
+---
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <img class="hero__wings" src="{{ site.logo | relative_url }}" alt="" width="160" height="75">
+      <h1>Hi, I'm Will.</h1>
+      <p class="lede">
+        I'm an entomologist, and I spend a lot of my free time on the same question I work on all day: <em>what lives here?</em>
+      </p>
+      <p>
+        Lately that means pulling up lawn to make room for native plants, watching what turns up at a new backyard pond, building little tools for iNaturalist data, and mapping Guyana in OpenStreetMap. This site is where I keep track of the things I'm having fun with.
+      </p>
+    </div>
+    <img class="hero__photo" src="{{ '/images/site/will.jpg' | relative_url }}" alt="Will smiling in front of tall goldenrod, with blue mountain ridgelines behind him">
+  </div>
+</section>
+
+<div id="projects">
+{% for section in site.data.sections %}
+  {% assign projects = site.projects | where: "section", section.key | sort: "order" %}
+  {% if projects.size > 0 %}
+  <section class="section" id="{{ section.key }}">
+    <div class="wrap">
+      <header class="section__head">
+        <h2><span class="dot dot--{{ section.key }}" aria-hidden="true"></span>{{ section.title }}</h2>
+        {% if section.intro %}<p>{{ section.intro }}</p>{% endif %}
+      </header>
+      <div class="cards">
+        {% for project in projects %}
+          {% include project-card.html project=project %}
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+{% endfor %}
+</div>
+
+<section class="section section--work" id="work">
+  <div class="wrap">
+    <header class="section__head">
+      <h2><span class="dot dot--work" aria-hidden="true"></span>The day job</h2>
+    </header>
+    <div class="work">
+      <div class="prose">
+        <p>
+          <strong>Discover Life in America.</strong> I'm the Director of Science and Research at <a href="https://dlia.org">Discover Life in America</a> (DLiA), a nonprofit partner of Great Smoky Mountains National Park. DLiA runs the All Taxa Biodiversity Inventory (ATBI)–an effort to find and document every species living in the park, from salamanders to slime molds. I help steer the science side of it: working with visiting taxonomists, tracking new park records, and wrangling a lot of species data.
+        </p>
+        <p>
+          <strong>SysEB.</strong> I'm also treasurer for the Systematics, Evolution, and Biodiversity (SysEB) Section of the <a href="https://entsoc.org">Entomological Society of America</a>.
+        </p>
+      </div>
+      <aside class="work__past">
+        <p>
+          Before DLiA, I studied dragonflies and damselflies (Odonata) and built software to identify them from pictures of their wings.
+        </p>
+        <p><a href="{{ '/past/' | relative_url }}">Past work, publications, and a 2015 trip journal &rarr;</a></p>
+      </aside>
+    </div>
+  </div>
+</section>

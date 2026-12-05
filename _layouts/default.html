@@ -1,45 +1,14 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
-<!--[if (IE 7)&!(IEMobile)]><html class="no-js lt-ie9 lt-ie8" lang="en"><![endif]-->
-<!--[if (IE 8)&!(IEMobile)]><html class="no-js lt-ie9" lang="en"><![endif]-->
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: 'en-US' }}">
   <head>
     {% include head.html %}
   </head>
-
-  <body id="site">
-    <!-- HEADER + NAVIGATION -->
-    <div id="header_wrap" class="outer">
-      <!-- HEADER -->
-      <header class="inner">
-        {% include header.html %}
-      </header>
-
-      <!-- NAVIGATION -->
-      <nav>
-        {% include navigation.html %}
-      </nav>
-      <br>
-
-    </div>
-
-
-    <!-- MAIN CONTENT -->
-    <div id="main_content_wrap" class="outer">
-      <section id="main_content" class="inner">
-        {{ content }}
-      </section>
-    </div>
-
-    <!-- FOOTER -->
-    <div class="footer-wrapper" class="outer">
-      <footer role="contentinfo">
-          {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include top-arrow.html %}
-    {% include analytics.html %}
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    {% include header.html %}
+    <main id="main">
+      {{ content }}
+    </main>
+    {% include footer.html %}
   </body>
-
 </html>
