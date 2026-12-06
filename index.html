@@ -18,6 +18,8 @@ title: Will Kuhn
   </div>
 </section>
 
+{% include inat-band.html %}
+
 <div id="projects">
 {% for section in site.data.sections %}
   {% assign projects = site.projects | where: "section", section.key | sort: "order" %}

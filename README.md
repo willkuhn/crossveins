@@ -14,6 +14,7 @@ Will Kuhn's personal site, built with Jekyll and served by GitHub Pages.
 | Footer links (iNaturalist, GitHub, …) | `_data/links.yml` |
 | Top navigation | `_data/navigation.yml` |
 | Colors, fonts, layout | `assets/css/style.css` |
+| The iNaturalist numbers, growth curve and photos | see below |
 
 ### Adding a project
 
@@ -33,6 +34,12 @@ links:                               # optional
 
 A few paragraphs about it. Photos go in `images/`.
 ```
+
+## The iNaturalist section
+
+The "What I've found" section on the home page is drawn from `_data/inat.json`. Don't edit that file by hand: `scripts/fetch_inat.py` rebuilds it from the iNaturalist API, and the **Update iNaturalist data** GitHub Action runs that script every Monday and commits the result. To refresh it sooner, open the Actions tab, pick that workflow, and click **Run workflow**.
+
+To change which place projects appear (the first one gets the big chart), edit `PROJECTS` at the top of `scripts/fetch_inat.py`. The markup is in `_includes/inat-band.html` and the charts are drawn by `assets/js/inat-charts.js`.
 
 ## Preview locally
 

@@ -143,6 +143,119 @@ h3 { font-size: 1.25rem; }
 .card--inat { --accent: var(--inat); }
 .card--maps { --accent: var(--maps); }
 
+/* What I've found: the iNaturalist band. Always a deep green, day or night. */
+
+.found {
+  --band: #1c2b21;
+  --band-2: #24372a;
+  --band-ink: #eef0e7;
+  --band-ink-2: #b4c2b3;
+  --band-rule: rgb(238 240 231 / 0.14);
+  --band-line: #a7d48c;
+  --band-link: #c5e6ae;
+  background: var(--band);
+  color: var(--band-ink);
+  padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(2.5rem, 6vw, 4.5rem);
+}
+@media (prefers-color-scheme: dark) { .found { --band: #18251d; --band-2: #213127; } }
+.found a { color: var(--band-link); }
+.found__head { margin-bottom: 2rem; }
+.found__head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-bottom: 0.25em; }
+.found__head p { margin: 0; color: var(--band-ink-2); }
+.found__sub { font-size: 1.3rem; margin: 2.75rem 0 1rem; }
+
+.found__top { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+
+.growth { margin: 0; }
+.growth figcaption h3 { font-size: clamp(1.35rem, 2.6vw, 1.7rem); margin-bottom: 0.2em; text-wrap: balance; }
+.growth figcaption p { margin: 0 0 1rem; color: var(--band-ink-2); font-size: 0.95rem; }
+.growth__plot { position: relative; height: clamp(240px, 32vw, 340px); outline: none; border-radius: 8px; }
+.growth__plot:focus-visible { box-shadow: 0 0 0 2px var(--band-line); }
+.growth__plot svg { display: block; overflow: visible; }
+.growth__plot .axis text { fill: var(--band-ink-2); font: 12px var(--sans); font-variant-numeric: tabular-nums; }
+.growth__plot .grid { stroke: var(--band-rule); stroke-width: 1; }
+.growth__plot .base { stroke: rgb(238 240 231 / 0.35); stroke-width: 1; }
+.growth__plot .line, .spark .line { fill: none; stroke: var(--band-line); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.growth__plot .area, .spark .area { fill: var(--band-line); opacity: 0.12; }
+.growth__plot .dot, .spark .dot { fill: var(--band-line); stroke: var(--band); stroke-width: 2; }
+.growth__plot .endlabel { fill: var(--band-ink); font: 600 14px var(--sans); }
+.growth__plot .hover { opacity: 0; pointer-events: none; }
+.growth__plot .hair { stroke: rgb(238 240 231 / 0.5); stroke-width: 1; }
+.growth__tip {
+  position: absolute; top: 0; left: 0; opacity: 0; pointer-events: none;
+  padding: 0.45rem 0.7rem; border-radius: 8px;
+  background: var(--band-ink); color: #1c2b21;
+  font-size: 0.85rem; line-height: 1.3; white-space: nowrap;
+  box-shadow: 0 6px 18px -8px rgb(0 0 0 / 0.6);
+}
+.growth__tip strong { display: block; font-size: 1rem; }
+.growth__tip span { color: #4a5a4f; }
+.growth__table { margin-top: 0.75rem; font-size: 0.9rem; color: var(--band-ink-2); }
+.growth__table summary { cursor: pointer; width: fit-content; }
+.growth__table table { margin-top: 0.75rem; border-collapse: collapse; min-width: 16rem; }
+.growth__table th, .growth__table td { padding: 0.3rem 1rem 0.3rem 0; border-bottom: 1px solid var(--band-rule); text-align: left; }
+.growth__table td:last-child, .growth__table th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+
+.me { padding: 1.4rem 1.5rem; background: var(--band-2); border-radius: var(--radius); }
+.me__label { margin: 0 0 1rem; color: var(--band-ink-2); font-size: 0.95rem; }
+.stats { margin: 0 0 1.25rem; display: grid; gap: 1rem; }
+.stats div { display: flex; flex-direction: column-reverse; }
+.stats dt { color: var(--band-ink-2); font-size: 0.95rem; }
+.stats dd { margin: 0; font-size: clamp(2rem, 3.6vw, 2.6rem); font-weight: 650; line-height: 1.05; letter-spacing: -0.02em; }
+.me p:last-child { margin: 0; }
+
+.places { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.place a {
+  display: flex; flex-direction: column; height: 100%;
+  padding: 1.1rem 1.2rem 1rem; border-radius: var(--radius);
+  background: var(--band-2); color: var(--band-ink); text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.place a:hover { background: #2b4132; transform: translateY(-2px); }
+.place a:focus-visible { outline: 2px solid var(--band-line); outline-offset: 2px; }
+.place__name { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; }
+.place__where { color: var(--band-ink-2); font-size: 0.88rem; }
+.place__value { margin-top: 0.8rem; font-size: 1.75rem; font-weight: 650; letter-spacing: -0.02em; line-height: 1.1; }
+.place__value small { font-size: 0.95rem; font-weight: 400; color: var(--band-ink-2); letter-spacing: 0; }
+.spark { display: block; width: 100%; height: 46px; margin: 0.4rem 0 0.5rem; overflow: visible; }
+.spark .dot { stroke: var(--band-2); }
+.place__meta { margin-top: auto; color: var(--band-ink-2); font-size: 0.82rem; }
+.place__meta span { white-space: nowrap; }
+
+.finds { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.6rem; }
+.finds a { position: relative; display: block; aspect-ratio: 1; overflow: hidden; border-radius: 10px; background: var(--band-2); color: #fff; text-decoration: none; }
+.finds img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s ease; }
+.finds a:hover img { transform: scale(1.05); }
+.finds a:focus-visible { outline: 2px solid var(--band-line); outline-offset: 2px; }
+.finds__cap {
+  position: absolute; inset: auto 0 0 0; padding: 1.6rem 0.6rem 0.5rem;
+  background: linear-gradient(to top, rgb(10 16 12 / 0.85), rgb(10 16 12 / 0));
+  font-size: 0.82rem; line-height: 1.25;
+}
+.finds__name { display: block; font-weight: 600; }
+.finds__name::first-letter { text-transform: uppercase; }
+.finds__sci { display: block; opacity: 0.8; font-size: 0.76rem; overflow-wrap: anywhere; }
+
+@media (max-width: 980px) { .finds { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .found__top { grid-template-columns: minmax(0, 1fr); }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+  .stats dd { font-size: 1.6rem; }
+  .finds { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .places { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .place a { padding: 0.9rem 0.9rem 0.85rem; }
+  .place__name { font-size: 1.05rem; }
+  .place__where { font-size: 0.8rem; }
+  .place__value { font-size: 1.4rem; }
+  .place__value small { font-size: 0.85rem; }
+  .spark { height: 36px; }
+  .place__meta { font-size: 0.75rem; }
+  .finds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) { .stats dt { font-size: 0.8rem; } }
+
 /* Day job */
 
 .section--work { background: var(--paper-2); }
@@ -210,6 +323,6 @@ article.prose > * { max-width: var(--measure); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .card { transition: none; }
-  .card:hover { transform: none; }
+  .card, .place a, .finds img { transition: none; }
+  .card:hover, .place a:hover, .finds a:hover img { transform: none; }
 }

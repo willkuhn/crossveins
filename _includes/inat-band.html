@@ -1,0 +1,79 @@
+{%- assign inat = site.data.inat -%}
+{%- assign featured = inat.projects[0] -%}
+<section class="found" id="found" aria-labelledby="found-title">
+  <div class="wrap">
+    <header class="found__head">
+      <h2 id="found-title">What I've found</h2>
+      <p>Numbers from <a href="{{ inat.user.url }}">iNaturalist</a>, updated weekly. Last updated {{ inat.updated | date: '%-d %B %Y' }}.</p>
+    </header>
+
+    <div class="found__top">
+      <figure class="growth">
+        <figcaption>
+          <h3>{% include num.html n=featured.species %} species in one Knoxville neighborhood</h3>
+          <p>Species observed in <a href="{{ featured.url }}">Life in Mount Pleasant</a>, by the date they were observed</p>
+        </figcaption>
+        <div class="growth__plot" id="growth" tabindex="0" role="img"
+             aria-label="Line chart: species observed in Mount Pleasant grew from {{ featured.series[0][1] }} in {{ featured.series[0][0] | date: '%B %Y' }} to {{ featured.species }} in {{ inat.updated | date: '%B %Y' }}. Use the left and right arrow keys to step through the months."></div>
+        <details class="growth__table">
+          <summary>Show the numbers</summary>
+          <table>
+            <thead><tr><th scope="col">Year</th><th scope="col">Species by year's end</th></tr></thead>
+            <tbody>
+            {%- for pt in featured.series -%}
+              {%- assign y = pt[0] | slice: 0, 4 -%}
+              {%- assign nxt = featured.series[forloop.index] -%}
+              {%- assign ny = nxt[0] | slice: 0, 4 -%}
+              {%- if forloop.last or ny != y %}
+              <tr><td>{{ y }}{% if forloop.last %} (so far){% endif %}</td><td>{% assign v = pt[1] %}{% include num.html n=v %}</td></tr>
+              {%- endif -%}
+            {%- endfor %}
+            </tbody>
+          </table>
+        </details>
+      </figure>
+
+      <div class="me">
+        <p class="me__label">Me, on iNaturalist since 2014</p>
+        <dl class="stats">
+          <div><dt>observations</dt><dd>{% include num.html n=inat.user.observations %}</dd></div>
+          <div><dt>species</dt><dd>{% include num.html n=inat.user.species %}</dd></div>
+          <div><dt>IDs for other people</dt><dd>{% include num.html n=inat.user.identifications %}</dd></div>
+        </dl>
+        <p><a href="{{ inat.user.url }}">My iNaturalist profile &rarr;</a></p>
+      </div>
+    </div>
+
+    <h3 class="found__sub">Places I keep tabs on</h3>
+    <ul class="places">
+      {%- for p in inat.projects %}
+      <li class="place">
+        <a href="{{ p.url }}">
+          <span class="place__name">{{ p.name }}</span>
+          <span class="place__where">{{ p.where }}</span>
+          <span class="place__value">{% include num.html n=p.species %} <small>species</small></span>
+          <svg class="spark" data-series="{{ forloop.index0 }}" role="img" aria-label="Species over time: {{ p.series[0][1] }} in {{ p.series[0][0] | date: '%Y' }}, {{ p.species }} now"></svg>
+          <span class="place__meta"><span>{% include num.html n=p.observations %} observations</span> · <span>{{ p.observers }} {% if p.observers == 1 %}observer{% else %}observers{% endif %}</span> · <span>since {{ p.series[0][0] | date: '%Y' }}</span></span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+
+    <h3 class="found__sub">Recent finds</h3>
+    <ul class="finds">
+      {%- for f in inat.photos %}
+      <li>
+        <a href="{{ f.url }}" title="Observed {{ f.observed | date: '%-d %B %Y' }}. Photo {{ f.attribution | escape }}">
+          <img src="{{ f.photo }}" alt="{{ f.name | escape }}" loading="lazy" width="500" height="500">
+          <span class="finds__cap">
+            <span class="finds__name">{{ f.name | escape }}</span>
+            {%- if f.name != f.scientific %}<span class="finds__sci">{% if f.italic %}<i>{{ f.scientific | escape }}</i>{% else %}{{ f.scientific | escape }}{% endif %}</span>{% endif %}
+          </span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <script type="application/json" id="inat-series">{"growth": {{ featured.series | jsonify }}, "sparks": [{% for p in inat.projects %}{{ p.series | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
+  <script src="{{ '/assets/js/inat-charts.js' | relative_url }}" defer></script>
+</section>
