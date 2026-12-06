@@ -1,0 +1,12 @@
+<li>
+  <a href="{{ include.x.url }}">
+    {%- if include.x.photo %}
+    <img src="{{ include.x.photo }}" alt="" loading="lazy" width="240" height="240">
+    {%- else %}
+    <span class="pond__nophoto">No photo{% if include.x.group == "Amphibia" or include.x.group == "Aves" %} (sound){% endif %}</span>
+    {%- endif %}
+    <span class="pond__name">{{ include.x.name | escape }}</span>
+    {%- if include.x.name != include.x.scientific %}<span class="pond__sci">{% if include.x.italic %}<i>{{ include.x.scientific | escape }}</i>{% else %}{{ include.x.scientific | escape }}{% endif %}</span>{% endif %}
+    <span class="pond__date">{{ include.x.first | date: "%-d %b %Y" }}</span>
+  </a>
+</li>

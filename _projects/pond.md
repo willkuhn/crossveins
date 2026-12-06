@@ -9,6 +9,6 @@ I recently put a small pond in the backyard, and it's been a lot of fun watching
 
 I've been stocking it with interesting native plants from my area, both aquatic plants and marginals (those that grow along the water's edge), and building a rain garden around it–a shallow, planted basin that catches stormwater runoff and lets it soak into the ground instead of running off.
 
-Photos and a running list of pond visitors are coming soon.
+The first frog, an upland chorus frog (*Pseudacris feriarum*), showed up in February 2026, just after the pond was finished. By May, Cope's gray treefrogs (*Dryophytes chrysoscelis*) were calling around it every night and what are probably their tadpoles were in the water, and a spot-winged glider (*Pantala hymenaea*) was dipping her abdomen into it to lay eggs. In July the first dragonflies started emerging from the pond, among them a *Pantala*–the genus on this site's logo–that crawled out onto the pickerelweed.
 
-<!-- Ideas: a plant list table, a "first sightings" log (date, species, iNat link), and a photo or two. -->
+{% include pond-visitors.html %}

@@ -44,6 +44,31 @@
       </div>
     </div>
 
+
+    <figure class="pheno">
+      <figcaption>
+        <h3>What's out when in Mount Pleasant</h3>
+        <p>Observations by week of the year, all years together. Each row is shaded against its own busiest week, so it shows timing rather than totals. Busy weeks also reflect when I was out looking.</p>
+      </figcaption>
+      <div class="pheno__legend" aria-hidden="true"><span>Fewer</span><i></i><span>More observations</span></div>
+      <div class="pheno__plot" id="pheno" tabindex="0" role="img"
+           aria-label="Heat strip of observations by week of the year for {{ inat.phenology.size }} groups. Use the arrow keys to move between rows and weeks."></div>
+      <details class="growth__table">
+        <summary>Show the numbers</summary>
+        <div class="scroll">
+          <table>
+            <thead><tr><th scope="col">Observations</th>{% assign mo = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," %}{% for m in mo %}<th scope="col">{{ m }}</th>{% endfor %}<th scope="col">All</th></tr></thead>
+            <tbody>
+            {%- for r in inat.phenology %}
+              <tr><th scope="row">{{ r.label }}</th>{% for n in r.months %}<td>{% include num.html n=n %}</td>{% endfor %}<td>{% include num.html n=r.total %}</td></tr>
+            {%- endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p class="small">Months are approximate: iNaturalist counts these by week of the year.</p>
+      </details>
+    </figure>
+
     <h3 class="found__sub">Places I keep tabs on</h3>
     <ul class="places">
       {%- for p in inat.projects %}
@@ -74,6 +99,6 @@
       {%- endfor %}
     </ul>
   </div>
-  <script type="application/json" id="inat-series">{"growth": {{ featured.series | jsonify }}, "sparks": [{% for p in inat.projects %}{{ p.series | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
+  <script type="application/json" id="inat-series">{"growth": {{ featured.series | jsonify }}, "pheno": {{ inat.phenology | jsonify }}, "sparks": [{% for p in inat.projects %}{{ p.series | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
   <script src="{{ '/assets/js/inat-charts.js' | relative_url }}" defer></script>
 </section>

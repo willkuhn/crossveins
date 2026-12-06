@@ -1,0 +1,46 @@
+{%- assign pond = site.data.inat.pond -%}
+{%- capture groups_text -%}
+  {%- assign groups = pond.wild | group_by: "group" | sort: "size" | reverse -%}
+  {%- for g in groups -%}
+    {%- case g.name -%}
+      {%- when "Insecta" -%}{%- if g.size == 1 -%}{%- assign word = "insect" -%}{%- else -%}{%- assign word = "insects" -%}{%- endif -%}
+      {%- when "Aves" -%}{%- if g.size == 1 -%}{%- assign word = "bird" -%}{%- else -%}{%- assign word = "birds" -%}{%- endif -%}
+      {%- when "Amphibia" -%}{%- if g.size == 1 -%}{%- assign word = "amphibian" -%}{%- else -%}{%- assign word = "amphibians" -%}{%- endif -%}
+      {%- when "Reptilia" -%}{%- if g.size == 1 -%}{%- assign word = "reptile" -%}{%- else -%}{%- assign word = "reptiles" -%}{%- endif -%}
+      {%- when "Arachnida" -%}{%- if g.size == 1 -%}{%- assign word = "spider or kin" -%}{%- else -%}{%- assign word = "spiders and kin" -%}{%- endif -%}
+      {%- when "Mollusca" -%}{%- if g.size == 1 -%}{%- assign word = "snail or slug" -%}{%- else -%}{%- assign word = "snails and slugs" -%}{%- endif -%}
+      {%- when "Mammalia" -%}{%- if g.size == 1 -%}{%- assign word = "mammal" -%}{%- else -%}{%- assign word = "mammals" -%}{%- endif -%}
+      {%- when "Plantae" -%}{%- if g.size == 1 -%}{%- assign word = "plant" -%}{%- else -%}{%- assign word = "plants" -%}{%- endif -%}
+      {%- when "Fungi" -%}{%- if g.size == 1 -%}{%- assign word = "fungus" -%}{%- else -%}{%- assign word = "fungi" -%}{%- endif -%}
+      {%- when "Actinopterygii" -%}{%- assign word = "fish" -%}
+      {%- else -%}{%- if g.size == 1 -%}{%- assign word = "other animal" -%}{%- else -%}{%- assign word = "other animals" -%}{%- endif -%}
+    {%- endcase -%}
+    {%- if forloop.last and forloop.length > 2 %}, and {% elsif forloop.last and forloop.length == 2 %} and {% elsif forloop.first == false %}, {% endif -%}
+    {{ g.size }} {{ word }}
+  {%- endfor -%}
+{%- endcapture -%}
+
+<section class="pond" aria-labelledby="pond-title">
+  <h2 id="pond-title">Who's found the pond</h2>
+  <p class="pond__lede"><strong>{{ pond.wild.size }} kinds of plants and animals</strong> have turned up at the pond on their own so far: {{ groups_text | strip }}.</p>
+  <p class="muted small">From {{ pond.observations }} of my iNaturalist observations that mention the pond, shown once per kind, in the order they first appeared. <a href="{{ pond.search }}">See them all on iNaturalist</a>. Updated weekly.</p>
+
+  {%- assign months = pond.wild | group_by_exp: "x", "x.first | slice: 0, 7" %}
+  {%- for m in months %}
+  <h3 class="pond__month">{{ m.name | append: "-01" | date: "%B %Y" }} <span>{{ m.size }} new</span></h3>
+  <ul class="pond__grid">
+    {%- for x in m.items %}
+    {% include pond-tile.html x=x %}
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+
+  {%- if pond.planted.size > 0 %}
+  <h3 class="pond__month">What I planted</h3>
+  <ul class="pond__grid">
+    {%- for x in pond.planted %}
+    {% include pond-tile.html x=x %}
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</section>

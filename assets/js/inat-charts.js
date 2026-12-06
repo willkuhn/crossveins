@@ -115,6 +115,99 @@
   const growthObserver = new ResizeObserver(() => { drawGrowth(); hide(); });
   growthObserver.observe(box);
 
+  // ---- What's out when: weeks x groups heat strip --------------------------
+  const pbox = document.getElementById('pheno');
+  if (pbox && data.pheno) {
+    const rows = data.pheno.map(r => {
+      // 3-week rolling average, wrapping around the new year, then scaled to the row's peak.
+      const w = r.weeks, n = w.length;
+      const smooth = w.map((_, i) => (w[(i + n - 1) % n] + w[i] + w[(i + 1) % n]) / 3);
+      const peak = Math.max(...smooth) || 1;
+      return { label: r.label, raw: w, level: smooth.map(v => v / peak) };
+    });
+    const weekStart = i => new Date(2025, 0, 1 + 7 * i);
+    const weekLabel = i => {
+      const a = weekStart(i), b = new Date(2025, 0, 7 + 7 * i);
+      return MONTHS[a.getMonth()] + ' ' + a.getDate() + '–' + (a.getMonth() === b.getMonth() ? '' : MONTHS[b.getMonth()] + ' ') + b.getDate();
+    };
+    let cell = null, pg = null;
+    const ptip = document.createElement('div');
+    ptip.className = 'growth__tip';
+    ptip.setAttribute('aria-hidden', 'true');
+    const ptV = document.createElement('strong'), ptL = document.createElement('span');
+    ptip.append(ptV, ptL);
+
+    function drawPheno() {
+      const W = pbox.clientWidth;
+      if (!W) return;
+      const narrow = W < 560;
+      const lab = narrow ? 112 : 150, top = 20, gap = narrow ? 1 : 2;
+      const rh = narrow ? 20 : 24;
+      const cw = (W - lab) / 52;
+      const H = top + rows.length * (rh + gap);
+      pbox.style.height = H + 'px';
+      const svg = el('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}` });
+      const ax = el('g', { class: 'axis' }, svg);
+      MONTHS.forEach((m, i) => {
+        const doy = (new Date(2025, i, 1) - new Date(2025, 0, 1)) / 864e5;
+        const x = lab + doy / 7 * cw;
+        if (narrow && i % 3) return;
+        const t = el('text', { x, y: 12 }, ax);
+        t.textContent = m;
+      });
+      rows.forEach((r, ri) => {
+        const y = top + ri * (rh + gap);
+        const t = el('text', { x: lab - 10, y: y + rh / 2, 'text-anchor': 'end', 'dominant-baseline': 'middle', class: 'rowlabel' }, ax);
+        t.textContent = narrow ? r.label.replace('Bees, wasps & ants', 'Bees & wasps').replace('Butterflies & moths', 'Moths, butterflies').replace('Plants in flower', 'In flower') : r.label;
+        const g = el('g', {}, svg);
+        r.level.forEach((v, wi) => {
+          el('rect', { x: lab + wi * cw + gap / 2, y, width: Math.max(1, cw - gap), height: rh, rx: narrow ? 1 : 2,
+                       class: 'cell', 'fill-opacity': (0.07 + 0.93 * v).toFixed(3) }, g);
+        });
+      });
+      const hl = el('rect', { class: 'cellhl', width: Math.max(1, cw - gap) + 2, height: rh + 2, rx: 3 }, svg);
+      pbox.replaceChildren(svg, ptip);
+      pg = { lab, top, gap, rh, cw, W, hl };
+    }
+
+    function showCell(ri, wi) {
+      if (!pg) return;
+      ri = Math.max(0, Math.min(rows.length - 1, ri));
+      wi = (wi + 52) % 52;
+      cell = [ri, wi];
+      const x = pg.lab + wi * pg.cw + pg.gap / 2, y = pg.top + ri * (pg.rh + pg.gap);
+      pg.hl.setAttribute('x', x - 1); pg.hl.setAttribute('y', y - 1);
+      pg.hl.style.opacity = 1;
+      const n = rows[ri].raw[wi];
+      ptV.textContent = fmt(n) + (n === 1 ? ' observation' : ' observations');
+      ptL.textContent = rows[ri].label + ', ' + weekLabel(wi);
+      ptip.style.opacity = 1;
+      const tw = ptip.offsetWidth;
+      const left = x + pg.cw + 8 + tw > pg.W ? x - 8 - tw : x + pg.cw + 8;
+      ptip.style.transform = `translate(${left}px, ${Math.max(0, y - 46)}px)`;
+    }
+    function hideCell() { if (pg) { pg.hl.style.opacity = 0; ptip.style.opacity = 0; } }
+
+    pbox.addEventListener('pointermove', e => {
+      const r = pbox.getBoundingClientRect();
+      const px = e.clientX - r.left, py = e.clientY - r.top;
+      if (px < pg.lab || py < pg.top) return hideCell();
+      showCell(Math.floor((py - pg.top) / (pg.rh + pg.gap)), Math.floor((px - pg.lab) / pg.cw));
+    });
+    pbox.addEventListener('pointerleave', hideCell);
+    pbox.addEventListener('focus', () => showCell(...(cell || [0, 26])));
+    pbox.addEventListener('blur', hideCell);
+    pbox.addEventListener('keydown', e => {
+      const d = { ArrowLeft: [0, -1], ArrowRight: [0, 1], ArrowUp: [-1, 0], ArrowDown: [1, 0] }[e.key];
+      if (!d) return;
+      e.preventDefault();
+      const [ri, wi] = cell || [0, 26];
+      showCell(ri + d[0], wi + d[1]);
+    });
+    const phenoObserver = new ResizeObserver(() => { drawPheno(); hideCell(); });
+    phenoObserver.observe(pbox);
+  }
+
   // ---- Sparklines on the place tiles --------------------------------------
   const sparks = [...document.querySelectorAll('svg.spark')];
   function drawSparks() {

@@ -3,7 +3,7 @@
 
 Runs weekly from .github/workflows/inat-data.yml. Uses only the standard
 library. Requests are spaced a little over a second apart, per iNat's API
-recommended practices; a full run takes about three minutes.
+recommended practices; a full run takes about four minutes.
 
 Run it locally with:  python3 scripts/fetch_inat.py
 """
@@ -27,6 +27,24 @@ PROJECTS = [
     {"slug": "life-at-collier-preserve", "name": "Collier Preserve", "where": "A 12-acre park in north Knoxville"},
     {"slug": "life-in-dominion-ridge", "name": "Dominion Ridge", "where": "My parents' neighborhood in Texas"},
 ]
+# Rows of the "what's out when" chart for the featured project: a label and the
+# extra API filters for that row. Plants in flower use iNat's flowering annotation.
+PHENOLOGY = [
+    ("Plants in flower", {"term_id": 12, "term_value_id": 13}),
+    ("Butterflies & moths", {"taxon_id": 47157}),
+    ("Beetles", {"taxon_id": 47208}),
+    ("Bees, wasps & ants", {"taxon_id": 47201}),
+    ("Flies", {"taxon_id": 47822}),
+    ("True bugs", {"taxon_id": 47744}),
+    ("Spiders & kin", {"taxon_id": 47119}),
+    ("Fungi", {"taxon_id": 47170}),
+    ("Birds", {"taxon_id": 3}),
+]
+
+# The backyard pond: my Mount Pleasant observations that mention "pond"
+# (same search as the iNat link: notes, tags and names).
+POND = {"project_id": "life-in-mount-pleasant", "user_id": USER, "q": "pond", "verifiable": "any"}
+
 SPARK_POINTS = 24      # points on each small growth curve
 PHOTO_COUNT = 12       # photos in the recent-finds grid
 
@@ -130,7 +148,82 @@ def photos():
     return out
 
 
+def phenology(slug):
+    """Observations per week of the year, for each PHENOLOGY row."""
+    rows = []
+    for label, extra in PHENOLOGY:
+        hist = get("observations/histogram", project_id=slug, date_field="observed",
+                   interval="week_of_year", **extra)["results"]["week_of_year"]
+        weeks = [hist.get(str(w), 0) for w in range(1, 53)]
+        weeks[-1] += hist.get("53", 0)
+        # Rough monthly totals for the chart's table view (each week goes to the month its middle falls in).
+        months = [0] * 12
+        for i, n in enumerate(weeks):
+            months[(date(2025, 1, 1) + timedelta(days=7 * i + 3)).month - 1] += n
+        rows.append({"label": label, "weeks": weeks, "months": months, "total": sum(weeks)})
+    return rows
+
+
+def pond():
+    """Everything seen at the pond, one entry per kind of organism, in order of first sighting."""
+    obs, page = [], 1
+    while True:
+        r = get("observations", **POND, per_page=200, page=page, order_by="observed_on", order="asc")
+        obs += r["results"]
+        if len(obs) >= r["total_results"] or not r["results"]:
+            break
+        page += 1
+    taxa = {}
+    for o in obs:
+        t = o.get("taxon")
+        if not t or not o.get("observed_on"):
+            continue
+        key = (t["id"], bool(o["captive"]))
+        if key in taxa:
+            continue
+        photo = (o.get("photos") or [{}])[0].get("url")
+        taxa[key] = {
+            "id": t["id"],
+            "ancestors": t.get("ancestor_ids") or [],
+            "planted": bool(o["captive"]),
+            "first": o["observed_on"],
+            "url": o["uri"],
+            "name": t.get("preferred_common_name") or t.get("name"),
+            "scientific": t.get("name"),
+            "italic": (t.get("rank_level") or 99) <= 20,
+            "group": t.get("iconic_taxon_name") or "Other",
+            "photo": photo.replace("/square.", "/small.") if photo else None,
+        }
+
+    def leaves(items):
+        # Drop a genus or family when something more specific inside it was also seen.
+        ids = {x["id"] for x in items}
+        inner = {a for x in items for a in x["ancestors"] if a != x["id"]}
+        return [x for x in items if x["id"] not in (inner & ids)]
+
+    wild = sorted(leaves([x for x in taxa.values() if not x["planted"]]), key=lambda x: x["first"])
+    planted = sorted(leaves([x for x in taxa.values() if x["planted"]]), key=lambda x: x["first"])
+    for x in wild + planted:
+        del x["ancestors"], x["id"]
+    return {
+        "search": "https://www.inaturalist.org/observations?" + urllib.parse.urlencode(POND),
+        "observations": len(obs),
+        "wild": wild,
+        "planted": planted,
+    }
+
+
 def main():
+    only = set(sys.argv[1].split(",")) if len(sys.argv) > 1 else None
+    if only:
+        # e.g.  python3 scripts/fetch_inat.py pond,phenology  refreshes just those parts.
+        data = json.loads(OUT.read_text())
+        if "pond" in only:
+            data["pond"] = pond()
+        if "phenology" in only:
+            data["phenology"] = phenology(PROJECTS[0]["slug"])
+        OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+        return
     user = get("users/" + USER)["results"][0]
     data = {
         "updated": date.today().isoformat(),
@@ -143,6 +236,8 @@ def main():
         },
         "projects": [],
         "photos": photos(),
+        "phenology": phenology(PROJECTS[0]["slug"]),
+        "pond": pond(),
     }
     for i, p in enumerate(PROJECTS):
         slug = p["slug"]
