@@ -14,7 +14,7 @@ layout: default
     <h2>Links</h2>
     <ul class="link-list">
       {% for link in page.links %}
-        <li><a href="{{ link.url }}">{{ link.title }}</a>{% if link.note %} <span class="muted">– {{ link.note }}</span>{% endif %}</li>
+        <li><a href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.title }}</a>{% if link.note %} <span class="muted">– {{ link.note }}</span>{% endif %}</li>
       {% endfor %}
     </ul>
   {% endif %}
