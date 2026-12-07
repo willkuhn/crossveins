@@ -1,0 +1,63 @@
+{%- comment -%}A clickable sketch of the yard's beds (layout in _data/yard.yml,
+  plants from _data/plants.json). Without JavaScript the beds are links to
+  their lists, which all show; assets/js/yard.js shows one list at a time.
+  It is deliberately not to scale and not an aerial view.{%- endcomment -%}
+{%- assign P = site.data.plants -%}
+{%- assign loose = 0 -%}{%- for p in P.plants %}{% if p.beds.size == 0 %}{% assign loose = loose | plus: 1 %}{% endif %}{% endfor -%}
+<div class="bedmap" data-bedmap>
+  <figure>
+    <svg viewBox="0 0 440 620" role="group" aria-label="Sketch of the yard's beds, from the woods at the back to the street at the front">
+      {%- for m in site.data.yard.bedmap %}
+      {%- assign b = P.beds | where: "key", m.key | first -%}
+      {%- if b %}
+      {%- assign cx = m.w | divided_by: 2.0 | plus: m.x -%}
+      {%- assign cy = m.h | divided_by: 2.0 | plus: m.y -%}
+      {%- if m.rest %}{% assign lx = m.lx %}{% assign ly = m.ly %}{% assign anchor = m.anchor | default: "start" %}
+      {%- else %}{% assign lx = cx %}{% assign ly = cy | minus: 3 %}{% assign anchor = "middle" %}{% endif -%}
+      {%- if m.woods %}{% assign ly = m.y | plus: 42 %}{% endif %}
+      <a class="bed{% if m.rest %} bed--rest{% endif %}{% if m.pond %} bed--pond{% endif %}{% if m.woods %} bed--woods{% endif %}" href="#bed-{{ m.key }}" data-bed="{{ m.key }}" aria-label="{{ b.name }}: {{ b.count }} plants">
+        {%- if m.shape == "oval" %}
+        <ellipse class="shape" cx="{{ cx }}" cy="{{ cy }}" rx="{{ m.w | divided_by: 2.0 }}" ry="{{ m.h | divided_by: 2.0 }}"/>
+        {%- else %}
+        <rect class="shape" x="{{ m.x }}" y="{{ m.y }}" width="{{ m.w }}" height="{{ m.h }}" rx="{{ m.r | default: 0 }}"/>
+        {%- endif %}
+        {%- if m.woods %}
+        {%- for t in (0..10) %}<circle class="tree" cx="{{ t | times: 42 | plus: 14 }}" cy="{% cycle '11', '15', '9' %}" r="{% cycle '8', '10', '7', '9' %}"/>{% endfor %}
+        {%- endif %}
+        <text class="lbl" x="{{ lx }}" y="{{ ly }}" text-anchor="{{ anchor }}">{{ m.label }}</text>
+        <text class="cnt" x="{{ lx }}" y="{{ ly | plus: 16 }}" text-anchor="{{ anchor }}">{{ b.count }} plants</text>
+      </a>
+      {%- if m.key == "BY" %}
+      <rect class="house" x="140" y="344" width="160" height="64" rx="4"/>
+      <text class="tag" x="220" y="381" text-anchor="middle">House</text>
+      {%- endif %}
+      {%- endif %}
+      {%- endfor %}
+      <rect class="street" x="0" y="588" width="440" height="32"/>
+      <text class="tag" x="220" y="608" text-anchor="middle">Street</text>
+    </svg>
+    <figcaption class="bedmap__note">A sketch, not a map: nothing here is to scale. Pick a bed to see what grows there, or see the <a href="#bed-none" data-bed="none">{{ loose }} plants that turn up all over</a>.</figcaption>
+  </figure>
+  <div class="beds" tabindex="0" aria-label="Plants by bed">
+    {%- for b in P.beds %}
+    <section class="bedlist" id="bed-{{ b.key }}">
+      <h4>{{ b.name }}</h4>
+      <p>{{ b.count }} plants, {{ b.native }} of them native to Tennessee</p>
+      <ul class="plantlist">
+        {%- for p in P.plants %}{% if p.beds contains b.key %}
+        <li class="s-{{ p.status }}"><span>{% if p.common != "" %}{{ p.common }} <i>{{ p.sci }}</i>{% else %}<i>{{ p.sci }}</i>{% endif %}</span></li>
+        {%- endif %}{% endfor %}
+      </ul>
+    </section>
+    {%- endfor %}
+    <section class="bedlist" id="bed-none">
+      <h4>All over</h4>
+      <p>{{ loose }} plants that aren’t tied to any one bed, most of which came up on their own</p>
+      <ul class="plantlist">
+        {%- for p in P.plants %}{% if p.beds.size == 0 %}
+        <li class="s-{{ p.status }}"><span>{% if p.common != "" %}{{ p.common }} <i>{{ p.sci }}</i>{% else %}<i>{{ p.sci }}</i>{% endif %}</span></li>
+        {%- endif %}{% endfor %}
+      </ul>
+    </section>
+  </div>
+</div>

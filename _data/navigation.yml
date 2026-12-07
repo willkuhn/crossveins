@@ -1,8 +1,14 @@
-- title: Projects
-  url: /#projects
-- title: Now
-  url: /now/
-- title: Gear
-  url: /gear/
-- title: Past work
-  url: /past/
+# Top navigation. A page is marked as current when its front matter has
+# `nav:` set to the item's key.
+- key: yard
+  title: The yard
+  url: /yard/
+- key: nature
+  title: Recording nature
+  url: /nature/
+- key: holes
+  title: Rabbit holes
+  url: /rabbit-holes/
+- key: about
+  title: About
+  url: /about/

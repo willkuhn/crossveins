@@ -47,7 +47,7 @@
 
     <figure class="pheno">
       <figcaption>
-        <h3>What's out when in Mount Pleasant</h3>
+        <h3>Phenology of Mount Pleasant</h3>
         <p>Observations by week of the year, all years together. Each row is shaded against its own busiest week, so it shows timing rather than totals. Busy weeks also reflect when I was out looking.</p>
       </figcaption>
       <div class="pheno__legend" aria-hidden="true"><span>Fewer</span><i></i><span>More observations</span></div>
@@ -85,19 +85,7 @@
     </ul>
 
     <h3 class="found__sub">Recent finds</h3>
-    <ul class="finds">
-      {%- for f in inat.photos %}
-      <li>
-        <a href="{{ f.url }}" title="Observed {{ f.observed | date: '%-d %B %Y' }}. Photo {{ f.attribution | escape }}">
-          <img src="{{ f.photo }}" alt="{{ f.name | escape }}" loading="lazy" width="500" height="500">
-          <span class="finds__cap">
-            <span class="finds__name">{{ f.name | escape }}</span>
-            {%- if f.name != f.scientific %}<span class="finds__sci">{% if f.italic %}<i>{{ f.scientific | escape }}</i>{% else %}{{ f.scientific | escape }}{% endif %}</span>{% endif %}
-          </span>
-        </a>
-      </li>
-      {%- endfor %}
-    </ul>
+    {% include recent-finds.html %}
   </div>
   <script type="application/json" id="inat-series">{"growth": {{ featured.series | jsonify }}, "pheno": {{ inat.phenology | jsonify }}, "sparks": [{% for p in inat.projects %}{{ p.series | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
   <script src="{{ '/assets/js/inat-charts.js' | relative_url }}" defer></script>

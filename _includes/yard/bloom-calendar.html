@@ -1,0 +1,38 @@
+{%- comment -%}When the yard's native plants bloom, from _data/plants.json.
+  Rows are sorted by first month in bloom; assets/js/yard.js adds the bed filter.{%- endcomment -%}
+{%- assign P = site.data.plants -%}
+{%- assign rows = P.plants | where: "status", "native" | sort: "bloom_key" -%}
+{%- assign months = "January,February,March,April,May,June,July,August,September,October,November,December" | split: "," -%}
+{%- assign top = 0 -%}{%- for n in P.bloom_native %}{% if n > top %}{% assign top = n %}{% endif %}{% endfor -%}
+<div class="cal" data-calendar>
+  <div class="cal__tools" hidden>
+    <label for="cal-bed">Show</label>
+    <select id="cal-bed">
+      <option value="">The whole yard</option>
+      {%- for b in P.beds %}
+      <option value="{{ b.key }}">{{ b.name }}</option>
+      {%- endfor %}
+    </select>
+    <span class="cal__count" aria-live="polite"></span>
+  </div>
+  <div class="cal__scroll" tabindex="0" role="region" aria-label="Bloom calendar">
+    <table>
+      <caption class="visually-hidden">Months when each native plant in the yard is in bloom</caption>
+      <thead>
+        <tr><th scope="col">Plant</th>{% for m in months %}<th scope="col"><abbr title="{{ m }}">{{ m | slice: 0, 3 }}</abbr></th>{% endfor %}</tr>
+      </thead>
+      <tbody>
+        {%- for p in rows %}{% if p.months.size > 0 %}
+        {%- assign c = P.colors[p.color] | default: "#8fb365" %}
+        <tr data-beds="{{ p.beds | join: ' ' }}" style="--bloom: {{ c }}">
+          <th scope="row">{% if p.common != "" %}{{ p.common }} <i>{{ p.sci }}</i>{% else %}<i>{{ p.sci }}</i>{% endif %}</th>
+          {%- for m in (1..12) %}<td>{% if p.months contains m %}<span class="on"><span class="visually-hidden">{{ months[forloop.index0] }}</span></span>{% endif %}</td>{% endfor %}
+        </tr>
+        {%- endif %}{% endfor %}
+      </tbody>
+      <tfoot>
+        <tr><th scope="row">Species in bloom</th>{% for n in P.bloom_native %}<td><i style="height: {{ n | times: 2.5 | divided_by: top | round: 2 }}rem"></i><b>{{ n }}</b></td>{% endfor %}</tr>
+      </tfoot>
+    </table>
+  </div>
+</div>

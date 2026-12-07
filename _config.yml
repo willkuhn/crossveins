@@ -1,5 +1,6 @@
 title: Will Kuhn
-description: Entomologist and backyard naturalist. Native plants, a new pond, iNaturalist, OpenStreetMap, and biodiversity in the Smokies.
+tagline: Bugs, native plants & other rabbit holes.
+description: Entomologist and backyard naturalist in Knoxville, Tennessee. A native-plant yard and pond, iNaturalist, OpenStreetMap, and biodiversity in the Smokies.
 author: Will Kuhn
 lang: en-US
 logo: /images/header/Pantala_logo_v3.png
@@ -12,18 +13,11 @@ logo: /images/header/Pantala_logo_v3.png
 plugins:
   - jekyll-seo-tag
 
-collections:
-  projects:
-    output: true
-    permalink: /projects/:name/
-
 defaults:
   - scope: { path: "" }
     values: { layout: page }
-  - scope: { path: "", type: projects }
-    values: { layout: project }
   - scope: { path: "", type: posts }
-    values: { layout: post }
+    values: { layout: post, nav: about }
 
 # Keeps the old 2015 journal at the same addresses it always had.
 permalink: /:year-:month-:day/:title:output_ext
@@ -33,3 +27,4 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - scripts

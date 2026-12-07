@@ -1,0 +1,16 @@
+{%- comment -%}Recent finds from iNaturalist. Optional: limit=6{%- endcomment -%}
+{%- assign finds = site.data.inat.photos -%}
+{%- if include.limit -%}{%- assign finds = finds | slice: 0, include.limit -%}{%- endif -%}
+<ul class="finds">
+  {%- for f in finds %}
+  <li>
+    <a href="{{ f.url }}" title="Observed {{ f.observed | date: '%-d %B %Y' }}. Photo {{ f.attribution | escape }}">
+      <img src="{{ f.photo }}" alt="{{ f.name | escape }}" loading="lazy" width="500" height="500">
+      <span class="finds__cap">
+        <span class="finds__name">{{ f.name | escape }}</span>
+        {%- if f.name != f.scientific %}<span class="finds__sci">{% if f.italic %}<i>{{ f.scientific | escape }}</i>{% else %}{{ f.scientific | escape }}{% endif %}</span>{% endif %}
+      </span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

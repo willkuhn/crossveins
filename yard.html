@@ -1,0 +1,243 @@
+---
+layout: default
+title: The yard
+nav: yard
+permalink: /yard/
+description: How a mowed lawn in Knoxville became a native meadow, a pond and two rain gardens, and the bugs, birds and plants that moved in.
+scripts:
+  - /assets/js/yard.js
+---
+{%- assign P = site.data.plants -%}
+{%- assign Y = site.data.yard -%}
+{%- assign A = site.data.inat.associates -%}
+{%- assign mp = site.data.inat.projects[0] -%}
+
+<header class="wrap story-head">
+  <p class="eyebrow eyebrow--yard">The yard</p>
+  <h1>Meet the neighbors</h1>
+  <p class="lede">In 2020 we stopped mowing part of our back yard in Knoxville. It's since turned into a native meadow, a pond and two rain gardens, with {{ P.status.native }} kinds of native plants and a lot of new neighbors: bees, wasps, caterpillars, frogs, birds, and the things that eat them.</p>
+  <p class="muted">This is the story of how that happened, adapted from "The dirt on bugs," a talk I gave to Wild Ones in February 2025. The numbers marked <span class="live">live</span> update every week from iNaturalist.</p>
+</header>
+
+<div class="wrap story">
+  <nav class="toc" aria-label="Chapters">
+    <p>Chapters</p>
+    <ol>
+      <li><a href="#started">How it started</a></li>
+      <li><a href="#why-natives">Why native plants</a></li>
+      <li><a href="#meadow">The meadow</a></li>
+      <li><a href="#interactions">Who eats whom</a></li>
+      <li><a href="#pond">The pond and rain garden</a></li>
+      <li><a href="#growing">What's growing</a></li>
+      <li><a href="#start-small">Start small</a></li>
+    </ol>
+  </nav>
+
+  <div class="story__main">
+
+    <section class="chapter" id="started" aria-labelledby="started-h">
+      <header class="chapter__head"><span class="chapter__num" aria-hidden="true">1</span><h2 id="started-h">How it started</h2></header>
+      <p>My husband and I bought our house in 2016. It was our first house, and after a tiny apartment in New Jersey we felt like kings.</p>
+      <p>As the years went by, I loved watching the yard change with the seasons, especially in spring. There's a tree out back that we call the white cherry (it might actually be a plum; it's a bit of a mystery) that's covered in white flowers every spring. I started taking daily walks around the yard and noticing all the bees on it. There were so many, and so many different kinds!</p>
+      <div class="pair">
+        <figure>
+          <img src="{{ '/images/yard/cherry-tree.jpg' | relative_url }}" alt="A small tree covered in white blossoms at the edge of the back yard" width="1159" height="869" loading="lazy">
+        </figure>
+        <figure>
+          <img src="{{ '/images/yard/cherry-blossoms.jpg' | relative_url }}" alt="A close-up of the white five-petaled blossoms" width="651" height="869" loading="lazy">
+        </figure>
+      </div>
+      <p>I started photographing them and using <a href="https://www.inaturalist.org">iNaturalist</a> to put names to them. (iNaturalist is an app and website where people post photos of the living things they find, and other people help identify them.) Here are a few of the bees from that tree, plus one fly in a bee costume:</p>
+      {% include yard/species.html list=Y.bees %}
+      <p>Then I set up an iNaturalist project for our little neighborhood, <a href="{{ mp.url }}">Life in {{ mp.name }}</a>, to keep track of the bugs and plants I was finding. When COVID hit, I suddenly had a lot of time on my hands, and I ramped things up. The more I paid attention, the more I noticed, and I branched out from bugs to birds, plants, fungi and everything else.</p>
+    </section>
+
+    <section class="chapter" id="why-natives" aria-labelledby="why-natives-h">
+      <header class="chapter__head"><span class="chapter__num" aria-hidden="true">2</span><h2 id="why-natives-h">Why native plants</h2></header>
+      <p>But COVID was raging, and it felt like things were falling apart. Then I read Doug Tallamy's <i>Nature's Best Hope</i>. His argument is that native plants are the foundation of a healthy local ecosystem. Swap some of your non-native lawn for native plants, and you'll increase the variety of insects and everything else living in your little patch of the world. If you build it, they will come.</p>
+      <div class="compare">
+        <div class="compare__native">
+          <h3>Native plants</h3>
+          <ul>
+            <li>Evolved here, and adapted to this climate</li>
+            <li>Connected with other species here: herbivores, pathogens, competitors, parasites and decomposers</li>
+            <li>Kept in check by those connections</li>
+            <li>Play a vital role in the local ecosystem</li>
+          </ul>
+        </div>
+        <div class="compare__non">
+          <h3>Non-native plants</h3>
+          <ul>
+            <li>Evolved somewhere else, and not adapted to this climate</li>
+            <li>Poorly connected with other species here</li>
+            <li>Not kept in check, so some become invasive</li>
+            <li>Contribute little to the local ecosystem</li>
+          </ul>
+        </div>
+      </div>
+      <p>The reason has to do with who eats whom. Think of a local ecosystem as a pyramid. Plants (the producers) turn sunlight into food. Herbivores, mostly insects, eat the plants. Consumers like birds, spiders and predatory insects eat the herbivores, and decomposers recycle everything back into soil.</p>
+      <p>Tallamy points out that about 90% of plant-eating insects are specialists: they can only eat the plants they evolved with. So a yard of lawn and non-native shrubs is a pyramid with a hollow base. His fix comes down to two steps:</p>
+      {% include yard/pyramid.html %}
+      <p>Add more native plants at the bottom of the pyramid, and you add more of the things that eat those plants, and more of the things that eat <em>them</em>.</p>
+    </section>
+
+    <section class="chapter" id="meadow" aria-labelledby="meadow-h">
+      <header class="chapter__head"><span class="chapter__num" aria-hidden="true">3</span><h2 id="meadow-h">The meadow</h2></header>
+      <p>So I followed Tallamy's advice and set aside an oval of the back yard. We stopped mowing it to see what would come up on its own, then added native plants a few at a time. The woven edge and the paths came later, partly for us and partly for the neighbors: a border makes a meadow look intentional instead of abandoned.</p>
+      {% include yard/meadow.html %}
+      <p>Today there are <strong>{{ P.meadow_native }} kinds of native plants</strong> in the meadow. <a href="#bed-MDW" data-bed-link="MDW">See them all</a>.</p>
+    </section>
+
+    <section class="chapter" id="interactions" aria-labelledby="interactions-h">
+      <header class="chapter__head"><span class="chapter__num" aria-hidden="true">4</span><h2 id="interactions-h">Who eats whom</h2></header>
+      <p>So who moved in? Here are a few of my favorite neighbors, and how they fit together.</p>
+
+      <h3>One milkweed leaf, five species</h3>
+      <div class="leaf">
+        <figure>
+          <a href="https://www.inaturalist.org/observations/{{ Y.milkweed_leaf.obs }}"><img src="{{ Y.milkweed_leaf.photo }}" alt="{{ Y.milkweed_leaf.alt }}" loading="lazy"></a>
+          <figcaption class="figcap">The underside of a common milkweed leaf in the meadow.</figcaption>
+        </figure>
+        <ol class="cast">
+          {%- for c in Y.milkweed_leaf.cast %}
+          <li><b>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% if c.sci %} (<i>{{ c.sci }}</i>){% endif %}</b> {{ c.what }}{% if c.credit %}<small><a href="{{ c.credit_url }}">{{ c.credit }}</a></small>{% endif %}</li>
+          {%- endfor %}
+        </ol>
+      </div>
+      <div class="callout">
+        <p><strong class="big">{{ A.milkweed.species }}</strong> species recorded using milkweeds in the neighborhood so far, from pollinators to herbivores to the predators that hunt them. <span class="live">live</span> <a href="{{ A.milkweed.url }}">See them</a></p>
+      </div>
+      {% include yard/species.html list=Y.milkweed %}
+
+      <h3>Mountainmint</h3>
+      <p>Clustered mountainmint (<i>Pycnanthemum muticum</i>) is a pollinator magnet. When it's in bloom, it's covered in bees, wasps, flies, beetles and butterflies, plus the spiders that hunt them.</p>
+      <div class="callout">
+        <p><strong class="big">{{ A.mountainmint.species }}</strong> species recorded using mountainmints in the neighborhood. <span class="live">live</span> <a href="{{ A.mountainmint.url }}">See them</a></p>
+      </div>
+      {% include yard/species.html list=Y.mountainmint %}
+      <p>And a few neighbors eat the mint itself, including a fly whose larvae tunnel inside the leaves (<a href="https://bugguide.net/node/view/1056490">here's the adult</a>, in a photo by Charley Eiseman) and a moth whose caterpillars web the leaves together:</p>
+      {% include yard/species.html list=Y.mint_eaters %}
+
+      <h3>Last year's goldenrod stems</h3>
+      <p>Goldenrods (<i>Solidago</i>) host more than 90 kinds of caterpillars, according to the National Wildlife Federation, and we've recorded {{ A.goldenrod.species }} other species using them in the neighborhood <span class="live">live</span>. They're still busy after they die. We leave last summer's stems standing through the winter and spring, and small carpenter bees chew into the soft pith to nest. One old stem supported at least three species:</p>
+      {% include yard/species.html list=Y.goldenrod_stem %}
+
+      <h3>The goldenrod gall</h3>
+      <div class="pair">
+        <figure>
+          <a href="https://www.inaturalist.org/observations/{{ Y.gall.plant_obs }}"><img src="{{ Y.gall.plant_photo }}" alt="{{ Y.gall.plant_alt }}" loading="lazy"></a>
+        </figure>
+        <figure>
+          <a href="https://www.inaturalist.org/observations/{{ Y.gall.obs }}"><img src="{{ Y.gall.photo }}" alt="{{ Y.gall.alt }}" loading="lazy"></a>
+        </figure>
+      </div>
+      <p>The goldenrod gall fly (<i>Eurosta solidaginis</i>) lays its eggs in a young goldenrod stem, and the plant responds by growing this ball around the larva: a protective home and a pantry in one. The larva spends the winter inside and comes out as an <a href="{{ Y.gall.adult_url }}">adult fly</a> (photo by {{ Y.gall.adult_credit }}) the next spring.</p>
+      <p>The juicy larvae are snacks for mice and other rodents, and a whole crew of other insects either parasitize the gall-maker or move into the gall once the fly leaves. Each gall is an ecosystem unto itself. A few of the regulars, in photos by Beatriz Moisset on BugGuide:</p>
+      <ul class="gall-others">
+        {%- for o in Y.gall.others %}
+        <li>{% if o.url %}<a href="{{ o.url }}"><i>{{ o.name }}</i></a>{% else %}<i>{{ o.name }}</i>{% endif %}, {{ o.what }}</li>
+        {%- endfor %}
+      </ul>
+
+      <h3>Add it all up</h3>
+      <p>Each of these is one strand of the local food web. Since I started Life in {{ mp.name }}, my neighbors and I have recorded <strong>{% include num.html n=mp.species %} species</strong> in the neighborhood, including an American mink, a bobcat and coyotes. Here's how they stack up:</p>
+      {% include yard/pyramid.html live=true %}
+    </section>
+
+    <section class="chapter" id="pond" aria-labelledby="pond-h">
+      <header class="chapter__head"><span class="chapter__num" aria-hidden="true">5</span><h2 id="pond-h">The pond and rain garden</h2></header>
+      <p>In early 2026 we put a small pond in the back yard, and it's been a lot of fun watching new animals find it. Water brings in a whole different crowd than the rest of the yard does.</p>
+      <p>I've been stocking it with native plants from around here, both aquatic plants and marginals (the ones that grow along the water's edge), and building a rain garden around it–a shallow, planted basin that catches stormwater and lets it soak into the ground instead of running off. There's a bigger rain garden in the front yard, too. See what's growing <a href="#bed-POND" data-bed-link="POND">in the pond</a>, <a href="#bed-PRG" data-bed-link="PRG">around it</a> and <a href="#bed-RG" data-bed-link="RG">in the front rain garden</a>.</p>
+      <p>The first frog, an upland chorus frog (<i>Pseudacris feriarum</i>), showed up in February, just after the pond was finished. By May, Cope's gray treefrogs (<i>Dryophytes chrysoscelis</i>) were calling around it every night, what are probably their tadpoles were in the water, and a spot-winged glider (<i>Pantala hymenaea</i>) was dipping her abdomen into it to lay eggs. In July the first dragonflies started emerging from the pond, among them a <i>Pantala</i>–the genus on this site's logo–that crawled out onto the pickerelweed.</p>
+      {% include pond-visitors.html %}
+    </section>
+
+    <section class="chapter" id="growing" aria-labelledby="growing-h">
+      <header class="chapter__head"><span class="chapter__num" aria-hidden="true">6</span><h2 id="growing-h">What's growing</h2></header>
+      <p>I keep a spreadsheet of every plant in the yard: where it grows, whether it's native, when it blooms, and whether we planted it or it showed up on its own. Right now there are <strong>{{ P.total }} kinds of plants</strong> on it.</p>
+      {% include yard/plant-mix.html %}
+      <p class="small muted">"Native" here means native to Tennessee. A few more are native elsewhere in North America, and a few, like yarrow and dandelions, have both native and introduced populations here.</p>
+
+      <h3>Native plants, year by year</h3>
+      <p>The native plants that were here before we started, or that showed up on their own, are a mix of trees along the woods (oaks, maples, tuliptrees, sassafras), wildflowers and sedges that had been hiding in the lawn, and vines like greenbrier and summer grape. The planting I noted starts in 2021, with the biggest push in 2023.</p>
+      {% include yard/over-time.html %}
+      <p class="small muted">I didn't note when every plant went in, and I don't track when non-native plants arrive or get pulled out, so the line for them is just today's count. The goal is for it to keep dropping.</p>
+
+      <h3>Bed by bed</h3>
+      {% include yard/bed-map.html %}
+      {% include yard/status-key.html %}
+
+      <h3>What's blooming when</h3>
+      <p>Pollinators need food from late winter to late fall, so it helps to have something in bloom the whole time. Here's when the yard's native plants flower, colored by flower color.</p>
+      {% include yard/bloom-calendar.html %}
+      <p class="small muted">Updated {{ P.updated | date: "%B %Y" }}.</p>
+    </section>
+
+    <section class="chapter" id="start-small" aria-labelledby="start-small-h">
+      <header class="chapter__head"><span class="chapter__num" aria-hidden="true">7</span><h2 id="start-small-h">Start small</h2></header>
+      <p>You don't need a meadow to make a difference. Every positive change you make helps your local ecosystem. Here's what I'd suggest, and what I've learned along the way.</p>
+      <div class="tips">
+        <div>
+          <h3>Restore habitat</h3>
+          <ul>
+            <li>Shrink your lawn</li>
+            <li>Add native plants</li>
+            <li>Pull out non-native ones</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Go easy on the yard</h3>
+          <ul>
+            <li>Use fewer pesticides and herbicides</li>
+            <li>Leave the leaves and brush piles</li>
+            <li>Add a water feature, even a small one</li>
+            <li>Turn off outdoor lights at night</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Make it look intentional</h3>
+          <ul>
+            <li>Keep the areas the public sees "neat"</li>
+            <li>Put up a sign</li>
+            <li>Tell your neighbors what you're doing</li>
+          </ul>
+        </div>
+        <div>
+          <h3>A few caveats</h3>
+          <ul>
+            <li>Native plants can be messy. Embrace the mess!</li>
+            <li>For mosquitoes, use mosquito dunks instead of fogging</li>
+            <li>For Japanese beetles, use traps made for them</li>
+            <li>Spot-treat especially noxious invasive plants instead of spraying everything</li>
+            <li>Don't go all in. Start small and keep it manageable.</li>
+          </ul>
+        </div>
+      </div>
+      <p>What I love most about it: seeing old friends that come back every year, meeting new ones, and the surprises. At different times of year, at different times of day, and on different plants, there's always something new to find. It's infinitely more interesting than a lawn, and it feels like I'm making a small difference.</p>
+
+      <h3>Plants that pull the most weight</h3>
+      <p>If you're choosing what to plant, these native plants support the most wildlife. Numbers are kinds of caterpillars each one hosts, from the National Wildlife Federation.</p>
+      <ul class="keystone">
+        {%- for k in Y.keystone %}
+        <li><b>{{ k.name }}</b> <i>{{ k.sci }}</i><span>{% if k.hosts %}<strong>{{ k.hosts }}</strong> caterpillar species{% else %}{{ k.note | capitalize }}{% endif %}</span></li>
+        {%- endfor %}
+      </ul>
+
+      <h3>Resources</h3>
+      <div class="resources">
+        {%- for r in Y.resources %}
+        <div>
+          <h4>{{ r.heading }}</h4>
+          <ul>
+            {%- for i in r.items %}
+            <li>{% if i.url %}<a href="{{ i.url }}">{% if r.heading == "Books" %}<i>{{ i.title }}</i>{% else %}{{ i.title }}{% endif %}</a>{% elsif r.heading == "Books" %}<i>{{ i.title }}</i>{% else %}{{ i.title }}{% endif %}{% if i.by %}<small>{{ i.by }}</small>{% endif %}{% if i.note %}<small>{{ i.note }}</small>{% endif %}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endfor %}
+      </div>
+      <p>Go forth and meet your neighbors!</p>
+    </section>
+
+  </div>
+</div>

@@ -1,0 +1,14 @@
+{%- comment -%}A grid of species photos linked to their iNaturalist observations.
+  list: a list from _data/yard.yml    big: true for larger tiles{%- endcomment -%}
+<ul class="species{% if include.big %} species--big{% endif %}">
+  {%- for x in include.list %}
+  <li>
+    <a href="https://www.inaturalist.org/observations/{{ x.obs }}">
+      <img src="{{ x.photo }}" alt="{{ x.name | escape }}{% if x.note %}, {{ x.note | escape }}{% endif %}" loading="lazy" width="500" height="500">
+      <span class="species__name">{{ x.name }}</span>
+      {%- if x.sci != x.name %}<span class="species__sci">{% if x.italic %}<i>{{ x.sci }}</i>{% else %}{{ x.sci }}{% endif %}</span>{% endif %}
+      {%- if x.note %}<span class="species__note">{{ x.note }}</span>{% endif %}
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

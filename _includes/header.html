@@ -6,8 +6,7 @@
     </a>
     <nav aria-label="Main">
       {% for item in site.data.navigation %}
-        {% assign href = item.url | relative_url %}
-        <a href="{{ href }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        <a class="nav--{{ item.key }}" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.nav == item.key %} aria-current="true"{% endif %}>{{ item.title }}</a>
       {% endfor %}
     </nav>
   </div>

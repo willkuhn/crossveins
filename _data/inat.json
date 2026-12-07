@@ -2096,5 +2096,126 @@
    ],
    "total": 223
   }
- ]
+ ],
+ "smokies": {
+  "flagged": 465,
+  "mine": 343,
+  "url": "https://www.inaturalist.org/observations?field:New+Smokies+ATBI+record%3F=&place_id=72645&verifiable=any",
+  "dashboard": "https://willkuhn.github.io/random-iNat-tools/tools/smokies-atbi-new-records/"
+ },
+ "puddling": {
+  "smokies": 3433,
+  "url": "https://www.inaturalist.org/observations?field:Puddling+behavior%3F=yes&place_id=72645&verifiable=any"
+ },
+ "pyramid": [
+  {
+   "level": "producers",
+   "label": "native plants",
+   "species": 194
+  },
+  {
+   "level": "producers",
+   "label": "non-native plants",
+   "species": 94
+  },
+  {
+   "level": "producers",
+   "label": "mosses & liverworts",
+   "species": 8
+  },
+  {
+   "level": "herbivores",
+   "label": "moths & butterflies",
+   "species": 227
+  },
+  {
+   "level": "herbivores",
+   "label": "beetles",
+   "species": 231
+  },
+  {
+   "level": "herbivores",
+   "label": "true bugs",
+   "species": 163
+  },
+  {
+   "level": "herbivores",
+   "label": "bees",
+   "species": 48
+  },
+  {
+   "level": "herbivores",
+   "label": "grasshoppers & kin",
+   "species": 17
+  },
+  {
+   "level": "consumers",
+   "label": "flies",
+   "species": 235
+  },
+  {
+   "level": "consumers",
+   "label": "wasps",
+   "species": 113
+  },
+  {
+   "level": "consumers",
+   "label": "spiders & kin",
+   "species": 90
+  },
+  {
+   "level": "consumers",
+   "label": "birds",
+   "species": 56
+  },
+  {
+   "level": "consumers",
+   "label": "ants",
+   "species": 24
+  },
+  {
+   "level": "consumers",
+   "label": "dragonflies & damselflies",
+   "species": 24
+  },
+  {
+   "level": "consumers",
+   "label": "mammals",
+   "species": 13
+  },
+  {
+   "level": "consumers",
+   "label": "reptiles & amphibians",
+   "species": 12
+  },
+  {
+   "level": "decomposers",
+   "label": "fungi & lichens",
+   "species": 81
+  },
+  {
+   "level": "decomposers",
+   "label": "millipedes & kin",
+   "species": 17
+  },
+  {
+   "level": "decomposers",
+   "label": "snails & slugs",
+   "species": 12
+  }
+ ],
+ "associates": {
+  "milkweed": {
+   "species": 66,
+   "url": "https://www.inaturalist.org/observations?place_id=125323&verifiable=any&field:Associated+species+with+names+lookup=47911"
+  },
+  "mountainmint": {
+   "species": 94,
+   "url": "https://www.inaturalist.org/observations?place_id=125323&verifiable=any&field:Associated+species+with+names+lookup=126768"
+  },
+  "goldenrod": {
+   "species": 26,
+   "url": "https://www.inaturalist.org/observations?place_id=125323&verifiable=any&field:Associated+species+with+names+lookup=48678"
+  }
+ }
 }

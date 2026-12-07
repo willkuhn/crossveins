@@ -1,0 +1,71 @@
+---
+layout: default
+title: Recording nature
+nav: nature
+permalink: /nature/
+description: What I've found on iNaturalist, the places I keep tabs on, new species for Great Smoky Mountains National Park, and the iNat projects I love.
+---
+{%- assign inat = site.data.inat -%}
+<header class="wrap page-head">
+  <p class="eyebrow eyebrow--nature">Recording nature</p>
+  <h1>What lives here?</h1>
+  <p class="lede"><a href="https://www.inaturalist.org">iNaturalist</a> is where most of my naturalist time ends up. I post observations, help identify other people's, and use it to learn the plants, insects and everything else around me far better than I knew them before.</p>
+</header>
+
+{% include inat-band.html %}
+
+<section class="block" id="smokies" aria-labelledby="smokies-title">
+  <div class="wrap block__grid">
+    <div class="prose">
+      <h2 id="smokies-title">New records for the Smokies</h2>
+      <p>At work I help run the All Taxa Biodiversity Inventory (ATBI) in Great Smoky Mountains National Park–an effort to find and document every species living there. About 23,000 species are known from the park so far, and iNaturalist users keep finding ones that have never been recorded there.</p>
+      <p>So I keep up with new iNat observations from the park and flag the ones that look like new park records, so we can check them and add them to the list. I <a href="{{ inat.smokies.dashboard }}">vibe-coded a dashboard</a> to help me and some volunteer friends keep track.</p>
+      <p>Want to help? <a href="https://www.inaturalist.org/guides/9115">Smokies Most Wanted</a> is DLiA's scavenger hunt for species we still need from the park, and the <a href="https://www.inaturalist.org/projects/discover-life-in-america-atbi">Smokies ATBI project</a> collects everything observed there.</p>
+    </div>
+    <div>
+      <div class="stat accent--nature">
+        <span class="stat__num">{% include num.html n=inat.smokies.flagged %}</span>
+        <span class="stat__label">iNaturalist observations flagged as possible new Smokies records</span>
+        <p>{% include num.html n=inat.smokies.mine %} of them flagged by me. <a href="{{ inat.smokies.url }}">See them all</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="curating" aria-labelledby="curating-title">
+  <div class="wrap block__grid">
+    <div class="prose">
+      <h2 id="curating-title">Curating</h2>
+      <p>I'm also a curator on iNaturalist (a volunteer who helps maintain the site's taxonomy and data). Most of my curation work has been helping Great Smoky Mountains National Park obscure the locations of sensitive species, so that observations of rare plants and animals don't lead people straight to them.</p>
+    </div>
+    <div>
+      <div class="stat accent--nature">
+        <span class="stat__num">{% include num.html n=inat.user.identifications %}</span>
+        <span class="stat__label">identifications for other people</span>
+        <p><a href="{{ inat.user.url }}">My iNaturalist profile</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="projects" aria-labelledby="projects-title">
+  <div class="wrap">
+    <div class="prose">
+      <h2 id="projects-title">Projects I love</h2>
+      <p>iNaturalist projects collect observations around a place, a group of organisms or a question. Some of my favorites:</p>
+    </div>
+    <ul class="chips">
+      <li><a href="https://www.inaturalist.org/projects/galls-of-north-america">Galls of North America</a></li>
+      <li><a href="https://www.inaturalist.org/projects/leafminers-of-north-america">Leafminers of North America</a></li>
+      <li><a href="https://www.inaturalist.org/projects/entomopathogenic-fungi-umbrella">Entomopathogenic Fungi</a></li>
+      <li><a href="https://www.inaturalist.org/projects/parasitic-apocrita-of-america">Parasitic Apocrita of America</a></li>
+      <li><a href="https://www.inaturalist.org/projects/megachile-bee-leaf-cuts">Megachile bee leaf cuts</a></li>
+      <li><a href="https://www.inaturalist.org/projects/ground-nesting-bees-3e6882c0-a112-4ddb-b043-1da25638ce96">Ground Nesting Bees</a></li>
+      <li><a href="https://www.inaturalist.org/projects/pollinator-associations">Pollinator Associations</a></li>
+      <li><a href="https://www.inaturalist.org/projects/who-eats-whom">Who Eats Whom?</a></li>
+      <li><a href="https://www.inaturalist.org/projects/puddling-behavior">Puddling behavior</a></li>
+      <li><a href="https://www.inaturalist.org/projects/lgbtq-naturalists">LGBTQ+ Naturalists</a></li>
+    </ul>
+    <p class="prose">I also build little tools for working with iNaturalist data. They're in <a href="{{ '/rabbit-holes/' | relative_url }}#tools">Rabbit holes</a>.</p>
+  </div>
+</section>

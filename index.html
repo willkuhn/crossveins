@@ -2,68 +2,77 @@
 layout: default
 title: Will Kuhn
 ---
+{%- assign P = site.data.plants -%}
+{%- assign inat = site.data.inat -%}
+{%- assign doors = site.data.yard.doors -%}
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="hero__text">
       <img class="hero__wings" src="{{ site.logo | relative_url }}" alt="" width="160" height="75">
       <h1>Hi, I'm Will.</h1>
-      <p class="lede">
-        I'm an entomologist, and I spend a lot of my free time on the same question I work on all day: <em>what lives here?</em>
-      </p>
-      <p>
-        Lately that means pulling up lawn to make room for native plants, watching what turns up at a new backyard pond, building little tools for iNaturalist data, and mapping Guyana in OpenStreetMap. This site is where I keep track of the things I'm having fun with.
-      </p>
+      <p class="tagline">{{ site.tagline }}</p>
+      <p class="lede">I'm an entomologist in Knoxville, Tennessee, and I spend a lot of my free time on the same question I work on all day: <em>what lives here?</em></p>
+      <p>Lately that means turning our yard into habitat, recording everything I find on iNaturalist, and following whichever rabbit hole opens up next. This site is where I keep track of it all.</p>
     </div>
     <img class="hero__photo" src="{{ '/images/site/will.jpg' | relative_url }}" alt="Will smiling in front of tall goldenrod, with blue mountain ridgelines behind him">
   </div>
 </section>
 
-{% include inat-band.html %}
-
-<div id="projects">
-{% for section in site.data.sections %}
-  {% assign projects = site.projects | where: "section", section.key | sort: "order" %}
-  {% if projects.size > 0 %}
-  <section class="section" id="{{ section.key }}">
-    <div class="wrap">
-      <header class="section__head">
-        <h2><span class="dot dot--{{ section.key }}" aria-hidden="true"></span>{{ section.title }}</h2>
-        {% if section.intro %}<p>{{ section.intro }}</p>{% endif %}
-      </header>
-      <div class="cards">
-        {% for project in projects %}
-          {% include project-card.html project=project %}
-        {% endfor %}
-      </div>
-    </div>
-  </section>
-  {% endif %}
-{% endfor %}
-</div>
-
-<section class="section section--work" id="work">
+<section class="doors" aria-label="Start here">
   <div class="wrap">
-    <header class="section__head">
-      <h2><span class="dot dot--work" aria-hidden="true"></span>Work and other hats</h2>
+    <ul class="doors__grid">
+      <li class="door door--yard">
+        <a href="{{ '/yard/' | relative_url }}">
+          <img src="{{ '/images/yard/meadow-2024-09.jpg' | relative_url }}" alt="" width="1200" height="900">
+          <span class="door__body">
+            <span class="door__num">{{ P.status.native }}</span>
+            <span class="door__unit">kinds of native plants in our yard</span>
+            <span class="door__title">The yard</span>
+            <span class="door__blurb">How a mowed lawn became a meadow, a pond and two rain gardens, and who moved in.</span>
+            <span class="door__go">Read the story &rarr;</span>
+          </span>
+        </a>
+      </li>
+      <li class="door door--nature">
+        <a href="{{ '/nature/' | relative_url }}">
+          <img src="{{ doors.nature.photo }}" alt="" width="500" height="375">
+          <span class="door__body">
+            <span class="door__num">{% include num.html n=inat.user.observations %}</span>
+            <span class="door__unit">observations on iNaturalist</span>
+            <span class="door__title">Recording nature</span>
+            <span class="door__blurb">What I've found, the places I keep tabs on, and new species for the Smokies.</span>
+            <span class="door__go">See what I've found &rarr;</span>
+          </span>
+        </a>
+      </li>
+      <li class="door door--holes">
+        <a href="{{ '/rabbit-holes/' | relative_url }}">
+          <img src="{{ doors.holes.photo }}" alt="" width="500" height="375">
+          <span class="door__body">
+            <span class="door__num">{% include num.html n=site.data.osm.edits %}</span>
+            <span class="door__unit">edits to OpenStreetMap</span>
+            <span class="door__title">Rabbit holes</span>
+            <span class="door__blurb">Mapping Guyana, little tools for iNaturalist data, and butterflies drinking from mud.</span>
+            <span class="door__go">Fall in &rarr;</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="home-finds" aria-labelledby="finds-title">
+  <div class="wrap">
+    <header class="home-finds__head">
+      <h2 id="finds-title">Recent finds</h2>
+      <p><a href="{{ '/nature/' | relative_url }}">More on Recording nature &rarr;</a></p>
     </header>
-    <div class="work">
-      <div class="prose">
-        <p>
-          <strong>Discover Life in America.</strong> I'm the Director of Science and Research at <a href="https://dlia.org">Discover Life in America</a> (DLiA), a nonprofit partner of Great Smoky Mountains National Park. DLiA runs the All Taxa Biodiversity Inventory (ATBI)–an effort to find and document every species living in the park, from salamanders to slime molds. I help steer the science side of it: working with visiting taxonomists, tracking new park records, and wrangling a lot of species data. About 23,000 species are known from the Smokies so far, and iNaturalist users have observed about a third of them. (<a href="https://dlia.org/donate-now">Donate to DLiA</a>.)
-        </p>
-        <p>
-          <strong>SysEB.</strong> I'm also treasurer for the Systematics, Evolution, and Biodiversity (SysEB) Section of the <a href="https://entsoc.org">Entomological Society of America</a>.
-        </p>
-        <p>
-          <strong>Remote Area Medical.</strong> I'm a core volunteer with <a href="https://www.ramusa.org">Remote Area Medical</a> (RAM), a nonprofit that runs free pop-up clinics for dental, vision, and medical care. I lead the eye lab, where volunteers make glasses for patients on site.
-        </p>
-      </div>
-      <aside class="work__past">
-        <p>
-          Before DLiA, I studied dragonflies and damselflies (Odonata) and built software to identify them from pictures of their wings.
-        </p>
-        <p><a href="{{ '/past/' | relative_url }}">Past work, publications, and a 2015 trip journal &rarr;</a></p>
-      </aside>
-    </div>
+    {% include recent-finds.html limit=6 %}
+  </div>
+</section>
+
+<section class="dayjob">
+  <div class="wrap">
+    <p>By day I'm the Director of Science and Research at <a href="https://dlia.org">Discover Life in America</a>, helping find every species in Great Smoky Mountains National Park. <a href="{{ '/about/' | relative_url }}">More about me &rarr;</a></p>
   </div>
 </section>

@@ -1,7 +1,8 @@
 name: Update iNaturalist data
 
-# Refreshes _data/inat.json (the "What I've found" numbers and photos) every
-# Monday, and on demand from the Actions tab ("Run workflow").
+# Refreshes _data/inat.json and _data/osm.json (every live number on the site:
+# iNaturalist counts, charts and photos, plus OpenStreetMap edits) every Monday,
+# and on demand from the Actions tab ("Run workflow").
 on:
   schedule:
     - cron: "17 10 * * 1"
@@ -22,14 +23,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch from the iNaturalist API
+      - name: Fetch from the iNaturalist and OpenStreetMap APIs
         run: python3 scripts/fetch_inat.py
 
       - name: Commit and rebuild the site if anything changed
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add _data/inat.json
+          git add _data/inat.json _data/osm.json
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0

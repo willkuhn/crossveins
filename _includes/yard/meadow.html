@@ -1,0 +1,24 @@
+{%- comment -%}The meadow photo timeline (frames are in _data/yard.yml).
+  Works as a swipeable strip without JavaScript; assets/js/yard.js adds the controls.{%- endcomment -%}
+{%- assign frames = site.data.yard.meadow -%}
+<div class="tl" data-timeline>
+  <ol class="tl__frames" tabindex="0" aria-label="Photos of the meadow, {{ frames.first.date }} to {{ frames.last.date }}">
+    {%- for f in frames %}
+    <li id="meadow-{{ forloop.index }}">
+      <figure>
+        <img src="{{ f.image | relative_url }}" alt="{{ f.alt | escape }}" width="1200" height="900"{% unless forloop.first %} loading="lazy"{% endunless %}>
+        <figcaption><strong>{{ f.date }}</strong> {{ f.caption }}</figcaption>
+      </figure>
+    </li>
+    {%- endfor %}
+  </ol>
+  <div class="tl__controls" hidden>
+    <button type="button" class="tl__step" data-step="-1" aria-label="Earlier photo">&larr;</button>
+    <ol class="tl__stops">
+      {%- for f in frames %}
+      <li><button type="button" data-i="{{ forloop.index0 }}" aria-label="{{ f.date }}"><span>{{ f.date | split: " " | first | slice: 0, 3 }} &rsquo;{{ f.date | split: " " | last | slice: 2, 2 }}</span></button></li>
+      {%- endfor %}
+    </ol>
+    <button type="button" class="tl__step" data-step="1" aria-label="Later photo">&rarr;</button>
+  </div>
+</div>

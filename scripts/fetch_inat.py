@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Fetch iNaturalist stats for the home page and write them to _data/inat.json.
+"""Fetch the site's live numbers and write them to _data/inat.json and _data/osm.json.
 
 Runs weekly from .github/workflows/inat-data.yml. Uses only the standard
 library. Requests are spaced a little over a second apart, per iNat's API
-recommended practices; a full run takes about four minutes.
+recommended practices; a full run takes about five minutes.
 
 Run it locally with:  python3 scripts/fetch_inat.py
+Refresh just some parts with, e.g.:  python3 scripts/fetch_inat.py pyramid,osm
+(parts: pond, phenology, pyramid, associates, smokies, puddling, osm)
 """
 import json
 import math
@@ -45,6 +47,45 @@ PHENOLOGY = [
 # (same search as the iNat link: notes, tags and names).
 POND = {"project_id": "life-in-mount-pleasant", "user_id": USER, "q": "pond", "verifiable": "any"}
 
+# The food pyramid on The yard page: species found in Mount Pleasant, by group.
+# Each group sits on the level where most of its species feed.
+PYRAMID = [
+    ("producers", "native plants", {"taxon_id": 47126, "native": "true"}),
+    ("producers", "non-native plants", {"taxon_id": 47126, "introduced": "true"}),
+    ("producers", "mosses & liverworts", {"taxon_id": "311249,64615"}),
+    ("herbivores", "moths & butterflies", {"taxon_id": 47157}),
+    ("herbivores", "beetles", {"taxon_id": 47208}),
+    ("herbivores", "true bugs", {"taxon_id": 47744}),
+    ("herbivores", "bees", {"taxon_id": 630955}),
+    ("herbivores", "grasshoppers & kin", {"taxon_id": 47651}),
+    ("consumers", "flies", {"taxon_id": 47822}),
+    ("consumers", "wasps", {"taxon_id": 124417, "without_taxon_id": "630955,47336"}),
+    ("consumers", "spiders & kin", {"taxon_id": 47119}),
+    ("consumers", "birds", {"taxon_id": 3}),
+    ("consumers", "ants", {"taxon_id": 47336}),
+    ("consumers", "dragonflies & damselflies", {"taxon_id": 47792}),
+    ("consumers", "mammals", {"taxon_id": 40151}),
+    ("consumers", "reptiles & amphibians", {"taxon_id": "26036,20978"}),
+    ("decomposers", "fungi & lichens", {"taxon_id": 47170}),
+    ("decomposers", "millipedes & kin", {"taxon_id": 144128}),
+    ("decomposers", "snails & slugs", {"taxon_id": 47114}),
+]
+
+# Plants on The yard page, with the number of species recorded using them in
+# Mount Pleasant (iNat's "Associated species with names lookup" field).
+NEIGHBORHOOD_PLACE = 125323
+ASSOC_FIELD = "Associated species with names lookup"
+ASSOCIATES = {"milkweed": 47911, "mountainmint": 126768, "goldenrod": 48678}
+
+# Great Smoky Mountains National Park, and the observation fields I tag there.
+SMOKIES_PLACE = 72645
+NEW_RECORD_FIELD = ("New Smokies ATBI record?", 14382)
+PUDDLING_FIELD = "Puddling behavior?"
+
+OSM_USER = "willkuhn"
+OSM_API = "https://api.openstreetmap.org/api/0.6/"
+OSM_OUT = Path(__file__).resolve().parent.parent / "_data" / "osm.json"
+
 SPARK_POINTS = 24      # points on each small growth curve
 PHOTO_COUNT = 12       # photos in the recent-finds grid
 
@@ -55,10 +96,10 @@ OUT = Path(__file__).resolve().parent.parent / "_data" / "inat.json"
 _last = 0.0
 
 
-def get(path, **params):
+def get(path, base=API, **params):
     """GET an API path, at most about one request per second, with retries."""
     global _last
-    url = API + path + "?" + urllib.parse.urlencode(params)
+    url = base + path + "?" + urllib.parse.urlencode(params)
     for attempt in range(5):
         wait = 1.1 - (time.monotonic() - _last)
         if wait > 0:
@@ -213,16 +254,98 @@ def pond():
     }
 
 
+def web(params):
+    return "https://www.inaturalist.org/observations?" + urllib.parse.urlencode(params, safe=":")
+
+
+def pyramid(slug):
+    """Species found in a project, for each PYRAMID group."""
+    return [{"level": level, "label": label,
+             "species": total("observations/species_counts", project_id=slug, verifiable="any", **extra)}
+            for level, label, extra in PYRAMID]
+
+
+def associates():
+    """Species recorded using each ASSOCIATES plant in the neighborhood."""
+    out = {}
+    for key, taxon in ASSOCIATES.items():
+        q = {"place_id": NEIGHBORHOOD_PLACE, "verifiable": "any", "field:" + ASSOC_FIELD: taxon}
+        out[key] = {"species": total("observations/species_counts", **q), "url": web(q)}
+    return out
+
+
+def smokies():
+    """Observations flagged as possible new records for the Smokies: all of them, and the ones I flagged."""
+    name, field_id = NEW_RECORD_FIELD
+    q = {"field:" + name: "", "place_id": SMOKIES_PLACE, "verifiable": "any"}
+    flagged = mine = 0
+    above = 0
+    while True:
+        page = get("observations", **q, per_page=200, order_by="id", order="asc", id_above=above)["results"]
+        for o in page:
+            for v in o.get("ofvs") or []:
+                if v.get("field_id") == field_id:
+                    flagged += 1
+                    mine += (v.get("user") or {}).get("login") == USER
+        if len(page) < 200:
+            break
+        above = page[-1]["id"]
+    return {"flagged": flagged, "mine": mine, "url": web(q),
+            "dashboard": "https://willkuhn.github.io/random-iNat-tools/tools/smokies-atbi-new-records/"}
+
+
+def puddling():
+    """Smokies observations tagged as showing puddling."""
+    q = {"field:" + PUDDLING_FIELD: "yes", "place_id": SMOKIES_PLACE, "verifiable": "any"}
+    return {"smokies": total("observations", **q), "url": web(q)}
+
+
+def osm():
+    """My OpenStreetMap changesets and the edits in them."""
+    first = get("changesets.json", base=OSM_API, display_name=OSM_USER, limit=1)["changesets"][0]
+    user = get(f"user/{first['uid']}.json", base=OSM_API)["user"]
+    edits, before = 0, None
+    while True:
+        params = {"user": first["uid"], "limit": 100}
+        if before:
+            params["time"] = "2004-01-01," + before
+        page = get("changesets.json", base=OSM_API, **params)["changesets"]
+        edits += sum(c.get("changes_count", 0) for c in page)
+        if len(page) < 100:
+            break
+        before = page[-1]["created_at"]
+    return {
+        "updated": date.today().isoformat(),
+        "user": OSM_USER,
+        "url": "https://www.openstreetmap.org/user/" + OSM_USER,
+        "since": user["account_created"][:10],
+        "changesets": user["changesets"]["count"],
+        "edits": edits,
+    }
+
+
+def write_osm():
+    OSM_OUT.write_text(json.dumps(osm(), indent=1) + "\n")
+
+
 def main():
     only = set(sys.argv[1].split(",")) if len(sys.argv) > 1 else None
     if only:
         # e.g.  python3 scripts/fetch_inat.py pond,phenology  refreshes just those parts.
         data = json.loads(OUT.read_text())
-        if "pond" in only:
-            data["pond"] = pond()
-        if "phenology" in only:
-            data["phenology"] = phenology(PROJECTS[0]["slug"])
+        parts = {
+            "pond": pond,
+            "phenology": lambda: phenology(PROJECTS[0]["slug"]),
+            "pyramid": lambda: pyramid(PROJECTS[0]["slug"]),
+            "associates": associates,
+            "smokies": smokies,
+            "puddling": puddling,
+        }
+        for part in only - {"osm"}:
+            data[part] = parts[part]()
         OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+        if "osm" in only:
+            write_osm()
         return
     user = get("users/" + USER)["results"][0]
     data = {
@@ -238,6 +361,10 @@ def main():
         "photos": photos(),
         "phenology": phenology(PROJECTS[0]["slug"]),
         "pond": pond(),
+        "pyramid": pyramid(PROJECTS[0]["slug"]),
+        "associates": associates(),
+        "smokies": smokies(),
+        "puddling": puddling(),
     }
     for i, p in enumerate(PROJECTS):
         slug = p["slug"]
@@ -252,7 +379,8 @@ def main():
             "series": series,
         })
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
-    print("Wrote", OUT, file=sys.stderr)
+    write_osm()
+    print("Wrote", OUT, "and", OSM_OUT, file=sys.stderr)
 
 
 if __name__ == "__main__":

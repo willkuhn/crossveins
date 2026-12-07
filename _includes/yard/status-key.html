@@ -1,0 +1,9 @@
+{%- comment -%}The color key for native status. counts=true adds the number of species.{%- endcomment -%}
+{%- assign S = site.data.plants.status -%}
+<ul class="mix__key">
+  <li><i class="c-native"></i>{% if include.counts %}<b>{{ S.native }}</b> {% endif %}native to Tennessee</li>
+  <li><i class="c-regional"></i>{% if include.counts %}<b>{{ S.regional }}</b> {% endif %}native elsewhere in North America</li>
+  <li><i class="c-mixed"></i>{% if include.counts %}<b>{{ S.mixed }}</b> {% endif %}some kinds native, some not</li>
+  <li><i class="c-introduced"></i>{% if include.counts %}<b>{{ S.introduced }}</b> {% endif %}non-native</li>
+  <li><i class="c-unknown"></i>{% if include.counts %}<b>{{ S.unknown }}</b> {% endif %}not sure yet</li>
+</ul>

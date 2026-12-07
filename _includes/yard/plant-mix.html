@@ -1,0 +1,13 @@
+{%- comment -%}One bar showing how many plant species in the yard are native,
+  from _data/plants.json (built by scripts/build_plants.py).{%- endcomment -%}
+{%- assign P = site.data.plants -%}
+{%- assign S = P.status -%}
+<figure class="mix">
+  <div class="mix__bar" role="img" aria-label="{{ S.native }} of {{ P.total }} plant species are native to Tennessee, {{ S.introduced }} are non-native">
+    {%- assign keys = "native,regional,mixed,introduced,unknown" | split: "," -%}
+    {%- for k in keys %}{% if S[k] > 0 %}
+    <span class="c-{{ k }}" style="width: {{ S[k] | times: 100.0 | divided_by: P.total | round: 2 }}%"></span>
+    {%- endif %}{% endfor %}
+  </div>
+  {% include yard/status-key.html counts=true %}
+</figure>

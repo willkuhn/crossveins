@@ -2,44 +2,55 @@
 
 Will Kuhn's personal site, built with Jekyll and served by GitHub Pages.
 
+The site has a home page and four sections, in this order in the menu:
+
+| Page | File | What's on it |
+|:--|:--|:--|
+| Home | `index.html` | Intro and tagline, three "doors" (photo + one live number each), recent finds, one line on DLiA |
+| The yard | `yard.html` | A long story in seven chapters, adapted from the Wild Ones talk "The dirt on bugs" |
+| Recording nature | `nature.html` | Everything iNaturalist: "What I've found", places I track, new Smokies records, curating, favorite projects |
+| Rabbit holes | `rabbit-holes.html` | The puddling project, little iNat tools, OpenStreetMap in Guyana, and room for more |
+| About | `about.html` | Bio, Discover Life in America, other hats, and a link to past work |
+
+`past.md` (/past/) and the 2015 journal in `_posts/` have their own pages and count as part of About in the menu. The footer links to /past/.
+
 ## Where things live
 
 | To change… | Edit |
 |:--|:--|
-| The home page intro and "The day job" | `index.html` |
-| A project (card on the home page + its own page) | `_projects/<name>.md` |
-| The groups the project cards are sorted into | `_data/sections.yml` |
-| What I'm up to now | `now.md` |
-| Old research, publications, the 2015 journal | `past.md`, `_posts/` |
+| The tagline and site description | `_config.yml` |
+| Top navigation | `_data/navigation.yml` (each page's `nav:` sets which item is highlighted) |
 | Footer links (iNaturalist, GitHub, …) | `_data/links.yml` |
-| Top navigation | `_data/navigation.yml` |
+| The yard's photos, species lists, tips and resources | `_data/yard.yml` |
+| The meadow timeline frames | `meadow:` in `_data/yard.yml`, photos in `images/yard/` |
+| The bed map's layout | `bedmap:` in `_data/yard.yml` |
+| The yard's plant lists, bed map counts, bloom calendar | `_data/plants.json` (generated, see below) |
+| Old research, publications, the 2015 journal | `past.md`, `_posts/` |
 | Colors, fonts, layout | `assets/css/style.css` |
-| The iNaturalist numbers, growth curve and photos | see below |
+| The yard page's timeline, bed map and calendar filter | `assets/js/yard.js` |
 
-### Adding a project
+The yard page's widgets are includes in `_includes/yard/`, and the "Who's found the pond" section is `_includes/pond-visitors.html`.
 
-Make a new file in `_projects/`:
+### Adding a rabbit hole
 
-```markdown
----
-title: Moth sheet nights
-section: yard          # yard, inat or maps (see _data/sections.yml)
-order: 4               # position within its section
-summary: One line for the card on the home page.
-image: /images/yard/moth-sheet.jpg   # optional
-links:                               # optional
-  - title: My moth observations
-    url: https://www.inaturalist.org/...
----
+Copy one of the `<section class="block">` sections in `rabbit-holes.html`, paste it above "More to come", and give it a new `id`. There's a note at the bottom of the file on what can go in the right-hand column.
 
-A few paragraphs about it. Photos go in `images/`.
-```
+## Live numbers
 
-## The iNaturalist section
+### iNaturalist and OpenStreetMap
 
-The "What I've found" section on the home page is drawn from `_data/inat.json`. Don't edit that file by hand: `scripts/fetch_inat.py` rebuilds it from the iNaturalist API, and the **Update iNaturalist data** GitHub Action runs that script every Monday and commits the result. To refresh it sooner, open the Actions tab, pick that workflow, and click **Run workflow**.
+`scripts/fetch_inat.py` rebuilds `_data/inat.json` (iNaturalist) and `_data/osm.json` (OpenStreetMap edit counts). Don't edit those by hand. The **Update iNaturalist data** GitHub Action runs the script every Monday and commits the result; to refresh sooner, open the Actions tab, pick that workflow, and click **Run workflow**.
 
-To change which place projects appear (the first one gets the big chart), edit `PROJECTS` at the top of `scripts/fetch_inat.py`. The markup is in `_includes/inat-band.html` and the charts are drawn by `assets/js/inat-charts.js`.
+To run it yourself: `python3 scripts/fetch_inat.py` for everything, or name parts to refresh just those (`pond`, `phenology`, `pyramid`, `associates`, `smokies`, `puddling`, `osm`). The settings are at the top of the script: which place projects appear (`PROJECTS`; the first one gets the big chart), the food-pyramid groups, the plants whose visitors are counted, and the observation fields used for new Smokies records and puddling.
+
+### The plant spreadsheet
+
+`_data/plants.json` comes from the plant spreadsheet. To update it:
+
+1. In the spreadsheet, open the main tab and choose **File > Download > Comma-separated values**. Save it **outside this repository**: the raw sheet has notes, neighbors' names and sources that must not be published.
+2. Run `python3 scripts/build_plants.py ~/Downloads/<file>.csv`.
+
+The script only reads the columns it needs, drops anything not growing at our place, and drops bed codes it doesn't know (like a neighbor's yard). Plants named in `scripts/sensitive.txt`, or whose notes say rare, threatened or endangered, are counted in the totals but never listed or put on the map. That file is kept out of git so the names never reach the public repository; the script won't run without it. Bed names and map areas are in `BEDS` in the same file.
 
 ## Preview locally
 

@@ -21,13 +21,13 @@
 {%- endcapture -%}
 
 <section class="pond" aria-labelledby="pond-title">
-  <h2 id="pond-title">Who's found the pond</h2>
+  <h3 id="pond-title">Who's found the pond</h3>
   <p class="pond__lede"><strong>{{ pond.wild.size }} kinds of plants and animals</strong> have turned up at the pond on their own so far: {{ groups_text | strip }}.</p>
   <p class="muted small">From {{ pond.observations }} of my iNaturalist observations that mention the pond, shown once per kind, in the order they first appeared. <a href="{{ pond.search }}">See them all on iNaturalist</a>. Updated weekly.</p>
 
   {%- assign months = pond.wild | group_by_exp: "x", "x.first | slice: 0, 7" %}
   {%- for m in months %}
-  <h3 class="pond__month">{{ m.name | append: "-01" | date: "%B %Y" }} <span>{{ m.size }} new</span></h3>
+  <h4 class="pond__month">{{ m.name | append: "-01" | date: "%B %Y" }} <span>{{ m.size }} new</span></h4>
   <ul class="pond__grid">
     {%- for x in m.items %}
     {% include pond-tile.html x=x %}
@@ -36,7 +36,7 @@
   {%- endfor %}
 
   {%- if pond.planted.size > 0 %}
-  <h3 class="pond__month">What I planted</h3>
+  <h4 class="pond__month">What I planted</h4>
   <ul class="pond__grid">
     {%- for x in pond.planted %}
     {% include pond-tile.html x=x %}

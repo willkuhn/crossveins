@@ -1,0 +1,377 @@
+# Pictures and lists for The yard page (yard.html).
+# iNaturalist photos are mine (CC BY) and load from iNat's open-data bucket;
+# `obs` is the observation number, linked from each picture.
+
+# Chapter 3: the meadow photo timeline, oldest first. Photos live in images/yard/.
+meadow:
+  - date: March 2019
+    image: /images/yard/meadow-2019-03.jpg
+    alt: A plain lawn behind the house, seen from the deck, with a few shrubs and a fence along the woods
+    caption: Before. Just lawn, mowed every week.
+  - date: April 2020
+    image: /images/yard/meadow-2020-04.jpg
+    alt: The same lawn with an oval of taller, unmowed grass in the middle
+    caption: We stopped mowing an oval in the middle.
+  - date: September 2021
+    image: /images/yard/meadow-2021-09.jpg
+    alt: The oval is now tall and weedy, with yellow goldenrod blooming along the back
+    caption: And started adding native plants, like the goldenrod blooming here.
+  - date: August 2023
+    image: /images/yard/meadow-2023-08.jpg
+    alt: A thick mass of tall native plants with a low woven-stick edge, surrounded by mown grass
+    caption: More native plants, and a woven edge to make it look intentional.
+  - date: January 2024
+    image: /images/yard/meadow-2024-01.jpg
+    alt: The meadow under snow, its dead stems still standing
+    caption: In winter we leave the stems standing. Lots of insects spend the winter inside them.
+  - date: April 2024
+    image: /images/yard/meadow-2024-04.jpg
+    alt: Mulch paths curving through low spring growth in the meadow
+    caption: Paths, so we can walk through it and see who's home.
+  - date: May 2024
+    image: /images/yard/meadow-2024-05.jpg
+    alt: The meadow from across the yard, a green oval with paths, a woven border and a small shed behind
+    caption: Spring green-up.
+  - date: June 2024
+    image: /images/yard/meadow-2024-06.jpg
+    alt: Dense early-summer growth with orange butterfly milkweed in bloom
+    caption: Butterfly milkweed in bloom.
+  - date: September 2024
+    image: /images/yard/meadow-2024-09.jpg
+    alt: The meadow in late summer, packed with goldenrod and yellow flowers behind its woven edge
+    caption: By fall 2024, 43 kinds of native plants were growing in the meadow.
+  - date: May 2025
+    image: /images/yard/meadow-2025-05.jpg
+    alt: The meadow in spring, low green growth inside its woven-stick edge, with the shed and woods behind
+    caption: Early May, before the meadow fills in.
+  - date: September 2025
+    image: /images/yard/meadow-2025-09.jpg
+    alt: Tall meadow plants behind the woven-stick edge, with yellow sunflowers and purple ironweed in bloom and the shed behind
+    caption: The purple is tall ironweed.
+  - date: August 2026
+    image: /images/yard/meadow-2026-08.jpg
+    alt: A small stone-edged pond with new plantings around it, in front of the tall, dense meadow and the shed
+    caption: The new pond went in on the lawn in front of the meadow.
+  - date: October 2026
+    image: /images/yard/meadow-2026-10.jpg
+    alt: The pond and its planted ring in the lawn, with the meadow behind it full of yellow and white flowers
+    caption: The plantings around the pond are filling in too.
+
+# Chapter 1: some of the bees (and one bee mimic) on the white tree out back.
+bees:
+  - obs: 151871299
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/262107769/medium.jpeg
+    name: Nomad bee
+    sci: Nomada
+    italic: true
+  - obs: 152555568
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/263368465/medium.jpeg
+    name: Eastern carpenter bee
+    sci: Xylocopa virginica
+    italic: true
+  - obs: 203950900
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/360418980/medium.jpeg
+    name: Carlinville mining bee
+    sci: Andrena carlini
+    italic: true
+  - obs: 204198585
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/360895368/medium.jpeg
+    name: Mining bee
+    sci: Andrena
+    italic: true
+  - obs: 176156147
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/406620037/medium.jpg
+    name: Small carpenter bee
+    sci: Ceratina
+    italic: true
+  - obs: 152067597
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/262466846/medium.jpeg
+    name: Long-tailed aphideater
+    sci: Eupeodes americanus
+    italic: true
+    note: a hover fly dressed up as a bee
+
+# Chapter 4: one milkweed leaf.
+milkweed_leaf:
+  obs: 227656610
+  photo: https://inaturalist-open-data.s3.amazonaws.com/photos/403892424/large.jpeg
+  alt: The underside of a milkweed leaf with a green hover fly larva, small aphids, and swollen brown aphid mummies
+  cast:
+    - name: Common milkweed
+      what: the plant, feeding everyone else
+      url: https://www.inaturalist.org/observations/84410827
+    - name: Aphids
+      what: drinking its sap
+    - name: Ants
+      what: tending the aphids for their sugary honeydew
+    - name: Short-tailed aphideater larvae
+      sci: Eupeodes pomus
+      what: hover fly maggots eating the aphids
+      url: https://www.inaturalist.org/observations/227656610
+      credit: Adult photo by molanic on iNaturalist
+      credit_url: https://www.inaturalist.org/observations/93330644
+    - name: Aphid mummies
+      what: aphids hollowed out by tiny parasitoid wasps (Aphidiinae) growing inside them
+      credit: Adult wasp photo by Scott Justis on BugGuide
+      credit_url: https://bugguide.net/node/view/509939
+
+milkweed:
+  - obs: 170535706
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/295793563/medium.jpeg
+    name: Metallic sweat bee
+    sci: Augochloropsis (Paraugochloropsis)
+    italic: true
+  - obs: 170251976
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/295264774/medium.jpeg
+    name: Firefly
+    sci: Photuris
+    italic: true
+  - obs: 122224755
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/206917039/medium.jpeg
+    name: Swift feather-legged fly
+    sci: Trichopoda pennipes
+    italic: true
+    note: its larvae are parasitoids of true bugs
+  - obs: 121917520
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/206362150/medium.jpeg
+    name: Great spangled fritillary
+    sci: Argynnis cybele
+    italic: true
+
+mountainmint:
+  - obs: 230855142
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/409943401/medium.jpeg
+    name: Gray hairstreak
+    sci: Strymon melinus
+    italic: true
+  - obs: 230856181
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/409945373/medium.jpeg
+    name: Lemon cuckoo bumble bee
+    sci: Bombus citrinus
+    italic: true
+  - obs: 228934447
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/406320339/medium.jpeg
+    name: Yellow-collared scape moth
+    sci: Cisseps fulvicollis
+    italic: true
+  - obs: 228911557
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/406274470/medium.jpeg
+    name: Leafcutter bee
+    sci: Megachile
+    italic: true
+    note: with a mite riding on its antenna
+  - obs: 228054895
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/404647004/medium.jpeg
+    name: Crab spider
+    sci: Mecaphesa
+    italic: true
+    note: eating a bee
+  - obs: 227875105
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/404302083/medium.jpeg
+    name: Masked bee
+    sci: Hylaeus
+    italic: true
+  - obs: 174359940
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/302899518/medium.jpeg
+    name: Gold-marked thread-waisted wasp
+    sci: Eremnophila aureonotata
+    italic: true
+  - obs: 173383885
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/301100732/medium.jpeg
+    name: Common eastern firefly
+    sci: Photinus pyralis
+    italic: true
+  - obs: 223637114
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/396280147/medium.jpeg
+    name: Louisiana painted-dark bee
+    sci: Stelis louisae
+    italic: true
+  - obs: 184041887
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/321189298/medium.jpeg
+    name: Goldenrod soldier beetle
+    sci: Chauliognathus pensylvanicus
+    italic: true
+
+# Things that eat the mountainmint itself.
+mint_eaters:
+  - obs: 167086139
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/289404926/medium.jpeg
+    name: Mint leafminer
+    sci: Calycomyza menthae
+    italic: true
+    note: a fly whose larvae tunnel inside the leaves
+  - obs: 184948618
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/322915488/medium.jpeg
+    name: Mint moth caterpillar
+    sci: Pyrausta
+    italic: true
+    note: webbing leaves together
+  - obs: 226980200
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/402610527/medium.jpeg
+    name: Inornate pyrausta moth
+    sci: Pyrausta inornatalis
+    italic: true
+
+# Last summer's goldenrod stems.
+goldenrod_stem:
+  - obs: 204843460
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/362115740/medium.jpeg
+    name: Nimble ceratina
+    sci: Ceratina strenua
+    italic: true
+    note: a small carpenter bee carving a nest into the pith
+  - obs: 197600774
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/348073697/medium.jpg
+    name: A tiny chalcid wasp
+    sci: Baryscapus americanus
+    italic: true
+    note: several came out of a hollowed stem
+  - obs: 124624543
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/211251752/medium.jpeg
+    name: A eurytomid wasp
+    sci: Axima zabriskiei
+    italic: true
+    note: hanging around the open end of an old stem
+
+gall:
+  obs: 242939766
+  photo: https://inaturalist-open-data.s3.amazonaws.com/photos/433136845/medium.jpeg
+  alt: A goldenrod gall split open in someone's fingers, showing the chamber in the middle
+  plant_obs: 225185610
+  plant_photo: https://inaturalist-open-data.s3.amazonaws.com/photos/399213674/medium.jpeg
+  plant_alt: A goldenrod stem with a round gall swelling partway up
+  adult_credit: Cheryl Johnson
+  adult_url: https://bugguide.net/node/view/1080375
+  # Other insects that live off the gall fly or its gall. Photos by Beatriz Moisset on BugGuide.
+  others:
+    - name: Heterospilus eurostae
+      what: a braconid wasp
+      url: https://bugguide.net/node/view/275932
+    - name: Eurytoma gigantea
+      what: a eurytomid wasp
+      url: https://bugguide.net/node/view/296858
+    - name: Eurytoma
+      what: another eurytomid
+      url: https://bugguide.net/node/view/350532
+    - name: Doryctine braconids
+      what: more braconid wasps
+      url: https://bugguide.net/node/view/299988
+    - name: Mordellistena
+      what: a tumbling flower beetle whose larvae bore into the gall
+
+# Home page doors and other one-off photos.
+doors:
+  nature:
+    obs: 360759363
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/658317303/medium.jpg
+    alt: Tiny bright red dots of a lichen on gray bark
+  holes:
+    obs: 346760404
+    photo: https://inaturalist-open-data.s3.amazonaws.com/photos/632143800/medium.jpg
+    alt: Four yellow tiger swallowtails puddling together on wet leaf litter
+
+# Chapter 7. Caterpillar counts are from the National Wildlife Federation.
+keystone:
+  - name: Oaks
+    sci: Quercus
+    hosts: 432
+  - name: Plums & cherries
+    sci: Prunus
+    hosts: 320
+  - name: Willows
+    sci: Salix
+    hosts: 243
+  - name: Goldenrods
+    sci: Solidago
+    hosts: 90
+  - name: Ironweeds
+    sci: Vernonia
+    hosts: 20
+  - name: Mountainmints
+    sci: Pycnanthemum
+    note: a magnet for pollinators
+  - name: American asters
+    sci: Symphyotrichum
+    note: late-season food for bees
+
+resources:
+  - heading: Books
+    items:
+      - title: Nature's Best Hope
+        by: Doug Tallamy
+      - title: Bringing Nature Home
+        by: Doug Tallamy
+      - title: The Nature of Oaks
+        by: Doug Tallamy
+      - title: The Living Landscape
+        by: Rick Darke & Doug Tallamy
+      - title: Lawns into Meadows
+        by: Owen Wormser
+  - heading: Websites & apps
+    items:
+      - title: Homegrown National Park
+        url: https://homegrownnationalpark.org
+      - title: iNaturalist
+        url: https://www.inaturalist.org
+        note: website and app
+      - title: Merlin Bird ID
+        url: https://merlin.allaboutbirds.org
+      - title: PictureThis
+        url: https://www.picturethisai.com
+        note: plant identification app
+  - heading: Finding native plants
+    items:
+      - title: Native Plant Finder
+        url: https://www.nwf.org/nativeplantfinder
+        note: National Wildlife Federation
+      - title: Tennessee Smart Yards
+        url: https://tnyards.utk.edu
+      - title: Tennessee Native Plant Society
+        url: https://www.tnps.org
+  - heading: Buying native plants around Knoxville
+    items:
+      - title: Native Plant Rescue Squad
+        url: https://nativeplantrescuesquad.org
+        note: Knoxville
+      - title: Overhill Gardens
+        url: https://overhillgardens.com
+        note: Vonore
+      - title: Stanley's Greenhouse
+        url: https://stanleysgreenhouse.com
+        note: Knoxville
+      - title: Tennessee Naturescapes
+        url: https://tennesseenaturescapes.com
+        note: Clinton
+  - heading: Seeds and mail order
+    items:
+      - title: Roundstone Native Seed
+        url: https://roundstoneseed.com
+        note: Upton, Kentucky
+      - title: Prairie Moon Nursery
+        url: https://www.prairiemoon.com
+        note: Winona, Minnesota
+      - title: Tennessee Tree Day
+        url: https://www.tectn.org/tennesseetreeday.html
+        note: cheap native seedlings each spring, from the Tennessee Environmental Council
+
+# Chapter 6: the bed map, a sketch rather than a map. Each bed is a box on a
+# 440 x 620 canvas (x, y from the top left; w, h in the same units). Move or
+# resize them freely; the plant lists come from _data/plants.json by `key`.
+#   shape: oval draws an ellipse filling the box, otherwise a rounded box (r = corner radius)
+#   rest: true is a background area, drawn first, with its label at lx, ly
+bedmap:
+  - { key: BW,  label: Woods behind the yard, x: 0,   y: 0,   w: 440, h: 64,  r: 0, woods: true }
+  - { key: BY,  label: Rest of the back yard, x: 8,   y: 72,  w: 424, h: 262, r: 14, rest: true, lx: 22, ly: 312 }
+  - { key: FY,  label: Rest of the front yard, x: 8,  y: 418, w: 424, h: 160, r: 14, rest: true, lx: 420, ly: 440, anchor: end }
+  - { key: MDW, label: Native meadow,  x: 30,  y: 100, w: 240, h: 146, shape: oval }
+  - { key: CUT, label: Cut flowers,    x: 288, y: 84,  w: 132, h: 46,  r: 10 }
+  - { key: PRUN, label: White cherry,  x: 292, y: 146, w: 124, h: 80,  shape: oval }
+  - { key: POND, label: Pond,          x: 186, y: 260, w: 88,  h: 54,  shape: oval, pond: true }
+  - { key: PRG, label: Pond rain garden, x: 284, y: 260, w: 140, h: 54, r: 27 }
+  - { key: WLS, label: Side yard,      x: 312, y: 344, w: 120, h: 64,  r: 12 }
+  - { key: FDB, label: Front door,     x: 152, y: 424, w: 84,  h: 42,  r: 8 }
+  - { key: WCB, label: Weeping cherry, x: 18,  y: 428, w: 130, h: 50,  r: 25 }
+  - { key: DWB, label: Dogwood,        x: 298, y: 470, w: 122, h: 50,  r: 25 }
+  - { key: RG,  label: Rain garden,    x: 112, y: 472, w: 164, h: 58,  shape: oval }
+  - { key: MBB, label: Mailbox,        x: 18,  y: 530, w: 86,  h: 42,  r: 8 }
+  - { key: SWB, label: Sidewalk bed,   x: 114, y: 536, w: 306, h: 40,  r: 8 }

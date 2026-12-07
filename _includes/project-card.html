@@ -1,8 +1,0 @@
-<a class="card card--{{ include.project.section }}" href="{{ include.project.url | relative_url }}">
-  {% if include.project.image %}
-    <img class="card__img" src="{{ include.project.image | relative_url }}" alt="" loading="lazy">
-  {% endif %}
-  <h3>{{ include.project.title }}</h3>
-  <p>{{ include.project.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
-  <span class="card__more" aria-hidden="true">Read more &rarr;</span>
-</a>

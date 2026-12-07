@@ -1,0 +1,40 @@
+{%- comment -%}The food pyramid. With live=true it fills each level with the
+  number of species found in Mount Pleasant (from _data/inat.json).{%- endcomment -%}
+{%- assign groups = site.data.inat.pyramid -%}
+<figure class="pyramid">
+  <p class="pyramid__sun"><i aria-hidden="true"></i> Sunlight powers the whole thing</p>
+  <div class="pyramid__body">
+    {%- assign levels = "consumers,herbivores,producers,decomposers" | split: "," -%}
+    {%- for lv in levels %}
+    <div class="pyramid__level pyramid__level--{{ lv }}">
+      <h4>{{ lv }}</h4>
+      {%- if include.live %}
+      <ul class="pyramid__groups">
+        {%- for g in groups %}{% if g.level == lv %}
+        <li><b>{% include num.html n=g.species %}</b> {{ g.label }}</li>
+        {%- endif %}{% endfor %}
+      </ul>
+      {%- else %}
+      <span class="pyramid__eg">
+        {%- case lv -%}
+          {%- when "consumers" -%}birds, spiders, dragonflies, predatory and parasitic insects
+          {%- when "herbivores" -%}caterpillars, beetles, true bugs, and other plant-eaters
+          {%- when "producers" -%}plants: they turn sunlight into food
+          {%- when "decomposers" -%}fungi, millipedes, snails and more, recycling everything back into soil
+        {%- endcase -%}
+      </span>
+      {%- endif %}
+    </div>
+    {%- endfor %}
+  </div>
+  {%- if include.live %}
+  {%- assign mp = site.data.inat.projects | first %}
+  <p class="pyramid__total"><strong>{% include num.html n=mp.species %}</strong> species found in Mount Pleasant so far</p>
+  <figcaption class="figcap">Species my neighbors and I have recorded in <a href="{{ mp.url }}">Life in Mount Pleasant</a> on iNaturalist, by group. Each group sits on the level where most of its species feed, though plenty feed on more than one. Updated weekly.</figcaption>
+  {%- else %}
+  <div class="pyramid__actions">
+    <p><span>1</span>Add more native plants</p>
+    <p><span>2</span>Nix non-native plants</p>
+  </div>
+  {%- endif %}
+</figure>

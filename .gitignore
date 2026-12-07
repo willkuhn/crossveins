@@ -5,6 +5,14 @@ dev/
 
 # Jekyll
 _site/
+.jekyll-cache/
+Gemfile.lock
+
+# Names of rare plants at our place (see scripts/build_plants.py)
+scripts/sensitive.txt
+
+# Local preview settings
+.claude/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

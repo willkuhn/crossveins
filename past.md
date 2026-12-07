@@ -1,5 +1,6 @@
 ---
 title: Past work
+nav: about
 permalink: /past/
 lede: Before DLiA, I studied dragonflies and damselflies (Odonata) and built software to identify them from images of their wings. Here's that work, my publications, and a trip journal I never finished.
 ---

@@ -1,0 +1,78 @@
+---
+layout: default
+title: Rabbit holes
+nav: holes
+permalink: /rabbit-holes/
+description: A project on butterflies puddling in the Smokies, little tools for iNaturalist data, and mapping Guyana in OpenStreetMap.
+---
+{%- assign osm = site.data.osm -%}
+{%- assign inat = site.data.inat -%}
+<header class="wrap page-head">
+  <p class="eyebrow eyebrow--holes">Rabbit holes</p>
+  <h1>One thing leads to another</h1>
+  <p class="lede">I have a lot of interests, and every so often one of them swallows a few months of evenings. These are the ones I'm deep in right now.</p>
+</header>
+
+<section class="block" id="puddling" aria-labelledby="puddling-title">
+  <div class="wrap block__grid">
+    <div class="prose">
+      <h2 id="puddling-title">Who's puddling in the Smokies?</h2>
+      <p>Puddling is when insects, mostly butterflies, gather on mud, dung, sweat and the like to take up salts and minerals. It's common in the Smokies, and people post a lot of photos of it to iNaturalist. Taken together, those photos could tell us what's puddling, in what numbers, and on what.</p>
+      <p>So I built the <a href="https://willkuhn.github.io/inat-puddling-annotator/">puddling annotator</a>, a web app for a team of volunteers to work through every iNat observation of puddling in the park and record exactly that. If that sounds like fun, it's looking for annotators: <a href="https://github.com/willkuhn/inat-puddling-annotator">here's how to join</a>.</p>
+    </div>
+    <div>
+      <figure class="stat accent--holes">
+        <a href="https://www.inaturalist.org/observations/{{ site.data.yard.doors.holes.obs }}"><img class="about-photo" src="{{ site.data.yard.doors.holes.photo }}" alt="{{ site.data.yard.doors.holes.alt }}" loading="lazy"></a>
+        <span class="stat__num">{% include num.html n=inat.puddling.smokies %}</span>
+        <span class="stat__label">iNaturalist observations of puddling in the Smokies so far</span>
+        <p><a href="{{ inat.puddling.url }}">See them on iNaturalist</a></p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tools" aria-labelledby="tools-title">
+  <div class="wrap block__grid">
+    <div class="prose">
+      <h2 id="tools-title">Little tools for iNaturalist data</h2>
+      <p>I've been building small, single-purpose tools for working with iNaturalist data, mostly by vibe-coding them with Claude (an AI assistant): I describe what I want, Claude writes the code, and I test it, poke at it and steer. Each tool is a single web page that runs in your browser and talks directly to the public iNaturalist API, so there's nothing to install.</p>
+      <p><a href="https://github.com/willkuhn/random-iNat-tools">All the code is on GitHub</a>.</p>
+    </div>
+    <ul class="tool-list">
+      <li><a href="https://willkuhn.github.io/random-iNat-tools/tools/smokies-atbi-new-records/"><strong>Smokies ATBI new records</strong></a> <span>A dashboard of iNat observations flagged as new records for Great Smoky Mountains National Park.</span></li>
+      <li><a href="https://willkuhn.github.io/random-iNat-tools/tools/puddling-behavior/"><strong>Puddling behavior</strong></a> <span>What's puddling, where, and when, from observations tagged for puddling.</span></li>
+      <li><a href="https://willkuhn.github.io/random-iNat-tools/tools/who-eats-whom-food-web/"><strong>Who Eats Whom food web</strong></a> <span>Food webs and flow diagrams built from observations in the Who Eats Whom project.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="guyana" aria-labelledby="guyana-title">
+  <div class="wrap block__grid">
+    <div class="prose">
+      <h2 id="guyana-title">Mapping Guyana</h2>
+      <p><a href="https://www.openstreetmap.org">OpenStreetMap</a> (OSM) is a free map of the world that anyone can edit–a kind of Wikipedia for maps. I help fill it in, with a special focus on <a href="https://www.openstreetmap.org/#map=7/4.86/-58.93">Guyana</a>.</p>
+      <p>Mapping scratches the same itch as a species inventory: you're filling in what's known about a place, one feature at a time.</p>
+    </div>
+    <div>
+      <div class="stat accent--holes">
+        <span class="stat__num">{% include num.html n=osm.edits %}</span>
+        <span class="stat__label">edits to OpenStreetMap</span>
+        <p>In {{ osm.changesets }} sets of changes since {{ osm.since | date: "%B %Y" }}. <a href="{{ osm.url }}/history">See my edits</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-label="More to come">
+  <div class="wrap">
+    <div class="next-hole">
+      <p>There's always another one. Check back.</p>
+    </div>
+  </div>
+</section>
+{%- comment -%}
+  To add a rabbit hole, copy one of the sections above and paste it before
+  "More to come". Give it a new id (used in links like /rabbit-holes/#id) and
+  a heading id to match aria-labelledby. The right-hand column can hold a
+  .stat box, a .tool-list or a picture, or be left out (drop block__grid).
+{%- endcomment -%}

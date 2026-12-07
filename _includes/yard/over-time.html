@@ -1,0 +1,31 @@
+{%- comment -%}Native plant species in the yard by year, from _data/plants.json.
+  The pale base is what was already here or arrived on its own (the sheet
+  doesn't say when, so it's the same every year); the dark part is what we've
+  planted, by the year it went in; the hatched cap is planted, year not noted.{%- endcomment -%}
+{%- assign ot = site.data.plants.over_time -%}
+{%- assign last = ot.years | last -%}
+{%- assign first = ot.years | first -%}
+{%- assign max = ot.on_own | plus: last.planted | plus: ot.planted_year_unknown -%}
+{%- assign non = site.data.plants.status.introduced -%}
+<figure class="otime" style="--n: {{ ot.years.size }}">
+  <div class="otime__plot" role="img" aria-label="Native plant species in the yard: {{ ot.on_own }} in {{ first.year }}, {{ max }} in {{ last.year }}. There are {{ non }} non-native species today.">
+    {%- for y in ot.years %}
+    {%- assign tot = ot.on_own | plus: y.planted -%}
+    {%- if forloop.last %}{% assign tot = tot | plus: ot.planted_year_unknown %}{% endif %}
+    <div class="otime__col" style="--h: {{ tot | times: 100.0 | divided_by: max | round: 2 }}%">
+      <b>{{ tot }}</b>
+      {%- if forloop.last %}<span class="otime__unknown" style="height: {{ ot.planted_year_unknown | times: 100.0 | divided_by: max | round: 2 }}%"></span>{% endif %}
+      {%- if y.planted > 0 %}<span class="otime__planted" style="height: {{ y.planted | times: 100.0 | divided_by: max | round: 2 }}%"></span>{% endif %}
+      <span class="otime__own" style="height: {{ ot.on_own | times: 100.0 | divided_by: max | round: 2 }}%"></span>
+    </div>
+    {%- endfor %}
+    <div class="otime__ref" style="bottom: calc((100% - 1.5rem) * {{ non | times: 1.0 | divided_by: max | round: 4 }})"><span>{{ non }} non-native species today</span></div>
+  </div>
+  <div class="otime__years" aria-hidden="true">{% for y in ot.years %}<span>&rsquo;{{ y.year | modulo: 100 }}</span>{% endfor %}</div>
+  <ul class="mix__key">
+    <li><i class="otime__own"></i>already here, or showed up on their own</li>
+    <li><i class="otime__planted"></i>planted, by year</li>
+    <li><i class="otime__unknown"></i>planted, year not noted</li>
+    <li><i class="otime__key-ref"></i>non-native species today</li>
+  </ul>
+</figure>

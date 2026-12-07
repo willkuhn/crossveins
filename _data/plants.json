@@ -1,0 +1,4774 @@
+{
+ "updated": "2026-12-06",
+ "total": 288,
+ "status": {
+  "native": 183,
+  "regional": 13,
+  "mixed": 7,
+  "introduced": 70,
+  "unknown": 15
+ },
+ "meadow_native": 51,
+ "withheld": 2,
+ "over_time": {
+  "on_own": 75,
+  "planted_year_unknown": 47,
+  "years": [
+   {
+    "year": 2016,
+    "planted": 0,
+    "new": 0
+   },
+   {
+    "year": 2017,
+    "planted": 0,
+    "new": 0
+   },
+   {
+    "year": 2018,
+    "planted": 0,
+    "new": 0
+   },
+   {
+    "year": 2019,
+    "planted": 0,
+    "new": 0
+   },
+   {
+    "year": 2020,
+    "planted": 0,
+    "new": 0
+   },
+   {
+    "year": 2021,
+    "planted": 6,
+    "new": 6
+   },
+   {
+    "year": 2022,
+    "planted": 22,
+    "new": 16
+   },
+   {
+    "year": 2023,
+    "planted": 53,
+    "new": 31
+   },
+   {
+    "year": 2024,
+    "planted": 55,
+    "new": 2
+   },
+   {
+    "year": 2025,
+    "planted": 56,
+    "new": 1
+   },
+   {
+    "year": 2026,
+    "planted": 61,
+    "new": 5
+   }
+  ]
+ },
+ "bloom_native": [
+  0,
+  6,
+  25,
+  44,
+  39,
+  36,
+  46,
+  45,
+  36,
+  23,
+  2,
+  0
+ ],
+ "colors": {
+  "white": "#ece8d8",
+  "yellow": "#f2c230",
+  "light yellow": "#f3e08a",
+  "orange": "#ee8a2c",
+  "red": "#d3392f",
+  "maroon": "#7d2a33",
+  "pink": "#ec8fb4",
+  "magenta": "#c8397d",
+  "purple": "#8a5bb4",
+  "light purple": "#b9a0d8",
+  "blue": "#4e7fd0",
+  "light blue": "#93b9e6",
+  "indigo": "#4b4fa6",
+  "green": "#8fb365",
+  "brown": "#8a6542"
+ },
+ "beds": [
+  {
+   "key": "MDW",
+   "name": "Native meadow",
+   "area": "back",
+   "count": 64,
+   "native": 51
+  },
+  {
+   "key": "CUT",
+   "name": "Cut-flower bed",
+   "area": "back",
+   "count": 11,
+   "native": 9
+  },
+  {
+   "key": "PRUN",
+   "name": "Under the white cherry",
+   "area": "back",
+   "count": 6,
+   "native": 5
+  },
+  {
+   "key": "POND",
+   "name": "The pond",
+   "area": "back",
+   "count": 5,
+   "native": 3
+  },
+  {
+   "key": "PRG",
+   "name": "Pond rain garden",
+   "area": "back",
+   "count": 6,
+   "native": 5
+  },
+  {
+   "key": "BY",
+   "name": "Rest of the back yard",
+   "area": "back",
+   "count": 42,
+   "native": 27
+  },
+  {
+   "key": "BW",
+   "name": "Woods behind the yard",
+   "area": "woods",
+   "count": 12,
+   "native": 10
+  },
+  {
+   "key": "RG",
+   "name": "Rain garden",
+   "area": "front",
+   "count": 24,
+   "native": 22
+  },
+  {
+   "key": "DWB",
+   "name": "Dogwood bed",
+   "area": "front",
+   "count": 14,
+   "native": 14
+  },
+  {
+   "key": "SWB",
+   "name": "Sidewalk bed",
+   "area": "front",
+   "count": 12,
+   "native": 9
+  },
+  {
+   "key": "FDB",
+   "name": "Front-door bed",
+   "area": "front",
+   "count": 7,
+   "native": 7
+  },
+  {
+   "key": "WCB",
+   "name": "Weeping cherry bed",
+   "area": "front",
+   "count": 5,
+   "native": 4
+  },
+  {
+   "key": "MBB",
+   "name": "Mailbox bed",
+   "area": "front",
+   "count": 3,
+   "native": 2
+  },
+  {
+   "key": "WLS",
+   "name": "Side yard",
+   "area": "front",
+   "count": 4,
+   "native": 3
+  },
+  {
+   "key": "FY",
+   "name": "Rest of the front yard",
+   "area": "front",
+   "count": 29,
+   "native": 11
+  }
+ ],
+ "plants": [
+  {
+   "sci": "Rubus allegheniensis",
+   "common": "Allegheny blackberry",
+   "family": "Rosaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-allegheny blackberry"
+  },
+  {
+   "sci": "Heuchera sp.",
+   "common": "Alumroot",
+   "family": "Saxifragaceae",
+   "status": "unknown",
+   "added": true,
+   "year": 2025,
+   "beds": [
+    "SWB",
+    "WCB"
+   ],
+   "color": "pink",
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "03-08-alumroot"
+  },
+  {
+   "sci": "Callicarpa americana",
+   "common": "American beautyberry",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "DWB"
+   ],
+   "color": "pink",
+   "months": [
+    7
+   ],
+   "bloom_key": "07-11-american beautyberry"
+  },
+  {
+   "sci": "Erechtites hieraciifolius",
+   "common": "American burnweed",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "08-09-american burnweed"
+  },
+  {
+   "sci": "Gamochaeta americana",
+   "common": "American cudweed",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW",
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-american cudweed"
+  },
+  {
+   "sci": "Viola bicolor",
+   "common": "American field pansy",
+   "family": "Violaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "WLS"
+   ],
+   "color": "light purple",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-american field pansy"
+  },
+  {
+   "sci": "Ilex opaca",
+   "common": "American holly",
+   "family": "Aquifoliaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "white",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-american holly"
+  },
+  {
+   "sci": "Prunus americana",
+   "common": "American plum",
+   "family": "Rosaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "WLS"
+   ],
+   "color": "white",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "bloom_key": "02-09-american plum"
+  },
+  {
+   "sci": "Phytolacca americana",
+   "common": "American pokeweed",
+   "family": "Phytolaccaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY",
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "06-07-american pokeweed"
+  },
+  {
+   "sci": "Lonicera maackii",
+   "common": "Amur honeysuckle",
+   "family": "Caprifoliaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-amur honeysuckle"
+  },
+  {
+   "sci": "Agastache foeniculum",
+   "common": "Anise Hyssop",
+   "family": "Lamiaceae",
+   "status": "regional",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "SWB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Erigeron annuus",
+   "common": "Annual fleabane",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Rusicada privata",
+   "common": "Appalachian groundsel",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2026,
+   "beds": [
+    "PRG"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-appalachian groundsel"
+  },
+  {
+   "sci": "Viburnum dentatum",
+   "common": "Arrowwood viburnum",
+   "family": "Adoxaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "DWB"
+   ],
+   "color": "white",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-arrowwood viburnum"
+  },
+  {
+   "sci": "Elaeagnus umbellata",
+   "common": "Autumn olive",
+   "family": "Elaeagnaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-autumn olive"
+  },
+  {
+   "sci": "Smallanthus uvedalius",
+   "common": "Bear's Foot",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Perilla frutescens",
+   "common": "Beefsteak plant",
+   "family": "Lamiaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "magenta",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "04-05-beefsteak plant"
+  },
+  {
+   "sci": "Cynodon dactylon",
+   "common": "Bermuda grass",
+   "family": "Poaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Oenothera gaura",
+   "common": "Biennial beeblossom",
+   "family": "Onagraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-biennial beeblossom"
+  },
+  {
+   "sci": "Veronica persica",
+   "common": "Bird's-eye speedwell",
+   "family": "Plantaginaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "blue",
+   "months": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "02-08-bird's-eye speedwell"
+  },
+  {
+   "sci": "Prunus serotina",
+   "common": "Black cherry",
+   "family": "Rosaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-black cherry"
+  },
+  {
+   "sci": "Actaea racemosa",
+   "common": "Black cohosh",
+   "family": "Ranunculaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "DWB"
+   ],
+   "color": "maroon",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-black cohosh"
+  },
+  {
+   "sci": "Sanicula canadensis",
+   "common": "Black snakeroot",
+   "family": "Apiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-black snakeroot"
+  },
+  {
+   "sci": "Nyssa sylvatica",
+   "common": "Black tupelo",
+   "family": "Nyssaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "white",
+   "months": [
+    5
+   ],
+   "bloom_key": "05-11-black tupelo"
+  },
+  {
+   "sci": "Rudbeckia hirta",
+   "common": "Black-eyed Susan",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "06-07-black-eyed susan"
+  },
+  {
+   "sci": "Dicentra eximia",
+   "common": "Bleeding hearts",
+   "family": "Corydaleae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "FDB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Sanguinaria canadensis",
+   "common": "Bloodroot",
+   "family": "Papaveraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "DWB"
+   ],
+   "color": "white",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "bloom_key": "02-09-bloodroot"
+  },
+  {
+   "sci": "Iris",
+   "common": "Blue iris",
+   "family": "Iridaceae",
+   "status": "unknown",
+   "added": true,
+   "year": 2026,
+   "beds": [
+    "PRG"
+   ],
+   "color": "blue",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Conoclinium coelestinum",
+   "common": "Blue mistflower",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "RG"
+   ],
+   "color": "purple",
+   "months": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "bloom_key": "07-07-blue mistflower"
+  },
+  {
+   "sci": "Sisyrinchium sp.",
+   "common": "Blue-eyed grasses",
+   "family": "Iridaceae",
+   "status": "unknown",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "purple",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-blue-eyed grasses"
+  },
+  {
+   "sci": "Forsythia × intermedia",
+   "common": "Border forsythia",
+   "family": "Oleaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "yellow",
+   "months": [
+    2,
+    3
+   ],
+   "bloom_key": "02-10-border forsythia"
+  },
+  {
+   "sci": "Carex eburnea",
+   "common": "Bristle-leaved sedge",
+   "family": "Cyperaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Andropogon virginicus",
+   "common": "Broomsedge bluestem",
+   "family": "Poaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Rudbeckia triloba",
+   "common": "Brown-eyed Susan",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "SWB",
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "06-07-brown-eyed susan"
+  },
+  {
+   "sci": "Ranunculus bulbosus",
+   "common": "Bulbous buttercup",
+   "family": "Ranunculaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-bulbous buttercup"
+  },
+  {
+   "sci": "Euonymus alatus",
+   "common": "Burning bush",
+   "family": "Celastraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-burning bush"
+  },
+  {
+   "sci": "Asclepias tuberosa",
+   "common": "Butterfly milkweed",
+   "family": "Apocynaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "MDW",
+    "MBB"
+   ],
+   "color": "orange",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "05-07-butterfly milkweed"
+  },
+  {
+   "sci": "Cephalanthus occidentalis",
+   "common": "Buttonbush",
+   "family": "Rubiaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "RG"
+   ],
+   "color": "white",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "06-08-buttonbush"
+  },
+  {
+   "sci": "Pyrus calleryana",
+   "common": "Callery pear",
+   "family": "Rosaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    2
+   ],
+   "bloom_key": "02-11-callery pear"
+  },
+  {
+   "sci": "Prunus nigra",
+   "common": "Canada plum",
+   "family": "Rosaceae",
+   "status": "regional",
+   "added": false,
+   "year": null,
+   "beds": [
+    "PRUN"
+   ],
+   "color": "white",
+   "months": [
+    3
+   ],
+   "bloom_key": "03-11-canada plum"
+  },
+  {
+   "sci": "Lactuca canadensis",
+   "common": "Canada wild lettuce",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "06-09-canada wild lettuce"
+  },
+  {
+   "sci": "Asarum canadense",
+   "common": "Canadian wild ginger",
+   "family": "Aristolochiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2021,
+   "beds": [
+    "FDB"
+   ],
+   "color": "red",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-canadian wild ginger"
+  },
+  {
+   "sci": "Frangula caroliniana",
+   "common": "Carolina buckthorn",
+   "family": "Rhamnaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "white",
+   "months": [
+    5,
+    6
+   ],
+   "bloom_key": "05-10-carolina buckthorn"
+  },
+  {
+   "sci": "Geranium carolinianum",
+   "common": "Carolina crane's-bill",
+   "family": "Geraniaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-carolina crane's-bill"
+  },
+  {
+   "sci": "Calycanthus floridus",
+   "common": "Carolina sweetshrub",
+   "family": "Calycanthaceae",
+   "status": "native",
+   "added": true,
+   "year": 2021,
+   "beds": [
+    "RG",
+    "MBB"
+   ],
+   "color": "maroon",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-carolina sweetshrub"
+  },
+  {
+   "sci": "Galium aparine",
+   "common": "Catchweed bedstraw",
+   "family": "Rubiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "03-08-catchweed bedstraw"
+  },
+  {
+   "sci": "Stylophorum diphyllum",
+   "common": "Celandine poppy",
+   "family": "Papaveraceae",
+   "status": "native",
+   "added": true,
+   "year": 2025,
+   "beds": [
+    "BY",
+    "FDB",
+    "WCB"
+   ],
+   "color": "yellow",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-celandine poppy"
+  },
+  {
+   "sci": "Quercus montana",
+   "common": "Chestnut oak",
+   "family": "Fagaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Lespedeza cuneata",
+   "common": "Chinese bushclover",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ligustrum sinense",
+   "common": "Chinese privet",
+   "family": "Oleaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    5,
+    6
+   ],
+   "bloom_key": "05-10-chinese privet"
+  },
+  {
+   "sci": "Wisteria sinensis",
+   "common": "Chinese wisteria",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "purple",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-chinese wisteria"
+  },
+  {
+   "sci": "Dioscorea oppositifolia",
+   "common": "Chinese yam",
+   "family": "Dioscoreaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    7
+   ],
+   "bloom_key": "07-11-chinese yam"
+  },
+  {
+   "sci": "Polystichum acrostichoides",
+   "common": "Christmas fern",
+   "family": "Dryopteridaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "DWB",
+    "WCB",
+    "FDB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Osmunda cinnamomea",
+   "common": "Cinnamon fern",
+   "family": "Osmundaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Pycnanthemum muticum",
+   "common": "Clustered mountainmint",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "pink",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-clustered mountainmint"
+  },
+  {
+   "sci": "Physcomitrium pyriforme",
+   "common": "Common bladder moss",
+   "family": "Funariaceae",
+   "status": "regional",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Viola sororia",
+   "common": "Common blue violet",
+   "family": "Violaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "purple",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-common blue violet"
+  },
+  {
+   "sci": "Heliopsis helianthoides",
+   "common": "Common Cat's-ear",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Stellaria media",
+   "common": "Common chickweed",
+   "family": "Caryophyllaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-common chickweed"
+  },
+  {
+   "sci": "Taraxacum officinale",
+   "common": "Common dandelion",
+   "family": "Asteraceae",
+   "status": "mixed",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "03-04-common dandelion"
+  },
+  {
+   "sci": "Oenothera biennis",
+   "common": "Common evening primrose",
+   "family": "Onagraceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-common evening primrose"
+  },
+  {
+   "sci": "Celtis occidentalis",
+   "common": "Common hackberry",
+   "family": "Ulmaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Humulus lupulus",
+   "common": "Common hop",
+   "family": "Cannabaceae",
+   "status": "introduced",
+   "added": true,
+   "year": 2016,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Asclepias syriaca",
+   "common": "Common milkweed",
+   "family": "Apocynaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW",
+    "BY"
+   ],
+   "color": "magenta",
+   "months": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "05-08-common milkweed"
+  },
+  {
+   "sci": "Ipomoea purpurea",
+   "common": "Common morning-glory",
+   "family": "Convolvulaceae",
+   "status": "introduced",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "purple",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "04-06-common morning-glory"
+  },
+  {
+   "sci": "Papaver rhoeas",
+   "common": "Common poppy",
+   "family": "Papaveraceae",
+   "status": "introduced",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "CUT"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ambrosia artemisiifolia",
+   "common": "Common ragweed",
+   "family": "Asteraceae",
+   "status": "mixed",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "08-09-common ragweed"
+  },
+  {
+   "sci": "Prunella vulgaris",
+   "common": "Common selfheal",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "purple",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "05-06-common selfheal"
+  },
+  {
+   "sci": "Rumex acetosa",
+   "common": "Common sorrel",
+   "family": "Polygonaceae",
+   "status": "mixed",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "red",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-common sorrel"
+  },
+  {
+   "sci": "Vicia sativa",
+   "common": "Common Vetch",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "magenta",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-common vetch"
+  },
+  {
+   "sci": "Achillea millefolium",
+   "common": "Common yarrow",
+   "family": "Asteraceae",
+   "status": "mixed",
+   "added": true,
+   "year": null,
+   "beds": [
+    "SWB"
+   ],
+   "color": "white",
+   "months": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "04-08-common yarrow"
+  },
+  {
+   "sci": "Iris fulva",
+   "common": "Copper iris",
+   "family": "Iridaceae",
+   "status": "native",
+   "added": true,
+   "year": 2026,
+   "beds": [
+    "PRG"
+   ],
+   "color": "orange",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Lonicera sempervirens",
+   "common": "Coral honeysuckle",
+   "family": "Caprifoliaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "red",
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "03-08-coral honeysuckle"
+  },
+  {
+   "sci": "Symphoricarpos orbiculatus",
+   "common": "Coralberry",
+   "family": "Caprifoliaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "BY"
+   ],
+   "color": "green",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "07-09-coralberry"
+  },
+  {
+   "sci": "Veronica arvensis",
+   "common": "Corn speedwell",
+   "family": "Plantaginaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "blue",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-corn speedwell"
+  },
+  {
+   "sci": "Lagerstroemia indica",
+   "common": "Crape-myrtle",
+   "family": "Lythraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ranunculus repens",
+   "common": "Creeping buttercup",
+   "family": "Ranunculaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-creeping buttercup"
+  },
+  {
+   "sci": "Festuca rubra",
+   "common": "Creeping red fescue",
+   "family": "Poaceae",
+   "status": "mixed",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Oxalis corniculata",
+   "common": "Creeping Woodsorrel",
+   "family": "Oxalidaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-creeping woodsorrel"
+  },
+  {
+   "sci": "Hibiscus moscheutos",
+   "common": "Crimsoneyed rosemallow",
+   "family": "Malvaceae",
+   "status": "native",
+   "added": true,
+   "year": 2026,
+   "beds": [
+    "PRG"
+   ],
+   "color": "red",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Bignonia capreolata",
+   "common": "Crossvine",
+   "family": "Bignoniaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Rumex crispus",
+   "common": "Curly dock",
+   "family": "Polygonaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "green",
+   "months": [
+    6
+   ],
+   "bloom_key": "06-11-curly dock"
+  },
+  {
+   "sci": "Cardamine concatenata",
+   "common": "Cut-leaved toothwort",
+   "family": "Brassicaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "PRUN"
+   ],
+   "color": "pink",
+   "months": [
+    2,
+    3
+   ],
+   "bloom_key": "02-10-cut-leaved toothwort"
+  },
+  {
+   "sci": "Rudbeckia laciniata",
+   "common": "Cutleaf coneflower",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "06-09-cutleaf coneflower"
+  },
+  {
+   "sci": "Oenothera laciniata",
+   "common": "Cutleaf evening primrose",
+   "family": "Onagraceae",
+   "status": "native",
+   "added": true,
+   "year": 2024,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Paspalum dilatatum",
+   "common": "Dallis grass",
+   "family": "Poaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "green",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "06-07-dallis grass"
+  },
+  {
+   "sci": "Aralia spinosa",
+   "common": "Devil's walkingstick",
+   "family": "Araliaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "white",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "07-09-devil's walkingstick"
+  },
+  {
+   "sci": "Geranium molle",
+   "common": "Dove's-foot crane's-bill",
+   "family": "Geraniaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "pink",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Lemna minor",
+   "common": "Duckweed",
+   "family": "Lemnaceae",
+   "status": "unknown",
+   "added": true,
+   "year": null,
+   "beds": [
+    "POND"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Acalypha rhomboidea",
+   "common": "Eastern copperleaf",
+   "family": "Euphorbiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Toxicodendron radicans",
+   "common": "Eastern poison ivy",
+   "family": "Anacardiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    5
+   ],
+   "bloom_key": "05-11-eastern poison ivy"
+  },
+  {
+   "sci": "Cercis canadensis",
+   "common": "Eastern redbud",
+   "family": "Fabaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "magenta",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-eastern redbud"
+  },
+  {
+   "sci": "Juniperus virginiana",
+   "common": "Eastern redcedar",
+   "family": "Cupressaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW",
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Pinus strobus",
+   "common": "Eastern white pine",
+   "family": "Pinaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Carex blanda",
+   "common": "Eastern woodland sedge",
+   "family": "Cyperaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "green",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-eastern woodland sedge"
+  },
+  {
+   "sci": "Asplenium platyneuron",
+   "common": "Ebony spleenwort",
+   "family": "Aspleniaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY",
+    "PRUN"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Hedera helix",
+   "common": "English ivy",
+   "family": "Araliaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Panicum anceps",
+   "common": "Fall panicum",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Phlox paniculata",
+   "common": "Fall phlox",
+   "family": "Polemoniaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "pink",
+   "months": [
+    7,
+    8
+   ],
+   "bloom_key": "07-10-fall phlox"
+  },
+  {
+   "sci": "Eclipta prostrata",
+   "common": "False daisy",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY",
+    "FY"
+   ],
+   "color": "white",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-false daisy"
+  },
+  {
+   "sci": "Bryoandersonia sp.",
+   "common": "Feather moss",
+   "family": "Brachytheciaceae",
+   "status": "regional",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Sherardia arvensis",
+   "common": "Field madder",
+   "family": "Rubiaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "light purple",
+   "months": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "02-07-field madder"
+  },
+  {
+   "sci": "Prunus pensylvanica",
+   "common": "Fire cherry",
+   "family": "Rosaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "white",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "bloom_key": "02-09-fire cherry"
+  },
+  {
+   "sci": "Platygyrium repens",
+   "common": "Flat-brocade moss",
+   "family": "Hypnaceae",
+   "status": "regional",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Cornus florida",
+   "common": "Flowering dogwood",
+   "family": "Cornaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "DWB"
+   ],
+   "color": "white",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-flowering dogwood"
+  },
+  {
+   "sci": "Glyceria striata",
+   "common": "Fowl manna grass",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Carex vulpinoidea",
+   "common": "Fox Sedge",
+   "family": "Cyperaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ricciocarpos natans",
+   "common": "Fringed heartwort",
+   "family": "Ricciaceae",
+   "status": "regional",
+   "added": true,
+   "year": null,
+   "beds": [
+    "POND"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Verbesina virginica",
+   "common": "Frostweed",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "bloom_key": "08-08-frostweed"
+  },
+  {
+   "sci": "Tulipa gesneriana",
+   "common": "Garden tulip",
+   "family": "Liliaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Barbarea vulgaris",
+   "common": "Garden yellowrocket",
+   "family": "Brassicaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "yellow",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-garden yellowrocket"
+  },
+  {
+   "sci": "Tephrosia virginiana",
+   "common": "Goat’s Rue",
+   "family": "Fabaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Zizia aurea",
+   "common": "Golden Alexanders",
+   "family": "Apiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-golden alexanders"
+  },
+  {
+   "sci": "Solidago spp.",
+   "common": "Goldenrods",
+   "family": "Asteraceae",
+   "status": "unknown",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "08-09-goldenrods"
+  },
+  {
+   "sci": "Lysimachia clethroides",
+   "common": "Gooseneck loosestrife",
+   "family": "Primulaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    6,
+    7
+   ],
+   "bloom_key": "06-10-gooseneck loosestrife"
+  },
+  {
+   "sci": "Muscari armeniacum",
+   "common": "Grape hyacinth",
+   "family": "Asparagaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "WLS"
+   ],
+   "color": "purple",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-grape hyacinth"
+  },
+  {
+   "sci": "Cornus racemosa",
+   "common": "Gray dogwood",
+   "family": "Cornaceae",
+   "status": "regional",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "05-09-gray dogwood"
+  },
+  {
+   "sci": "Solidago nemoralis",
+   "common": "Gray goldenrod",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "06-07-gray goldenrod"
+  },
+  {
+   "sci": "Chrysogonum virginianum",
+   "common": "Green-and-gold",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-green-and-gold"
+  },
+  {
+   "sci": "Rudbeckia pinnata",
+   "common": "Grey-headed coneflower",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Glechoma hederacea",
+   "common": "Ground-ivy",
+   "family": "Lamiaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "purple",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-ground-ivy"
+  },
+  {
+   "sci": "Penstemon hirsutus",
+   "common": "Hairy Beardtongue",
+   "family": "Plantaginaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "CUT"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Galium pilosum",
+   "common": "Hairy bedstraw",
+   "family": "Rubiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "maroon",
+   "months": [
+    7
+   ],
+   "bloom_key": "07-11-hairy bedstraw"
+  },
+  {
+   "sci": "Cardamine hirsuta",
+   "common": "Hairy bittercress",
+   "family": "Brassicaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "bloom_key": "02-09-hairy bittercress"
+  },
+  {
+   "sci": "Fatoua villosa",
+   "common": "Hairy crabweed",
+   "family": "Moraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "green",
+   "months": [
+    9,
+    10
+   ],
+   "bloom_key": "09-10-hairy crabweed"
+  },
+  {
+   "sci": "Elephantopus tomentosus",
+   "common": "Hairy elephant's foot",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "MDW"
+   ],
+   "color": "purple",
+   "months": [
+    8,
+    9
+   ],
+   "bloom_key": "08-10-hairy elephant's foot"
+  },
+  {
+   "sci": "Pycnanthemum verticillatum var. pilosum",
+   "common": "Hairy mountainmint",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "CUT",
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    7
+   ],
+   "bloom_key": "07-11-hairy mountainmint"
+  },
+  {
+   "sci": "Symphyotrichum pilosum",
+   "common": "Hairy white oldfield aster",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-hairy white oldfield aster"
+  },
+  {
+   "sci": "Hibiscus laevis",
+   "common": "Halberdleaf rosemallow",
+   "family": "Malvaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG",
+    "PRG"
+   ],
+   "color": "white",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-halberdleaf rosemallow"
+  },
+  {
+   "sci": "Ampelopsis cordata",
+   "common": "Heart leaf peppervine",
+   "family": "Vitaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "05-09-heart leaf peppervine"
+  },
+  {
+   "sci": "Veronica officinalis",
+   "common": "Heath speedwell",
+   "family": "Plantaginaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "light purple",
+   "months": [
+    5,
+    6
+   ],
+   "bloom_key": "05-10-heath speedwell"
+  },
+  {
+   "sci": "Lamium amplexicaule",
+   "common": "Henbit deadnettle",
+   "family": "Lamiaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "magenta",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-henbit deadnettle"
+  },
+  {
+   "sci": "Pycnanthemum incanum",
+   "common": "Hoary mountainmint",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "SWB"
+   ],
+   "color": "white",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "06-09-hoary mountainmint"
+  },
+  {
+   "sci": "Eutrochium fistulosum",
+   "common": "Hollow Joe Pye weed",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "RG"
+   ],
+   "color": "pink",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "07-09-hollow joe pye weed"
+  },
+  {
+   "sci": "Cryptotaenia canadensis",
+   "common": "Honewort",
+   "family": "Apiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ranunculus recurvatus",
+   "common": "Hooked buttercup",
+   "family": "Ranunculaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-hooked buttercup"
+  },
+  {
+   "sci": "Trifolium campestre",
+   "common": "Hop trefoil",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-hop trefoil"
+  },
+  {
+   "sci": "Conyza canadensis var. canadensis",
+   "common": "Horseweed",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY",
+    "SWB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Amsonia hubrichtii",
+   "common": "Hubricht's bluestar",
+   "family": "Apocynaceae",
+   "status": "regional",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW",
+    "MBB"
+   ],
+   "color": "light blue",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-hubricht's bluestar"
+  },
+  {
+   "sci": "Hypochaeris radicata",
+   "common": "",
+   "family": "Asteraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "yellow",
+   "months": [
+    5
+   ],
+   "bloom_key": "05-11-"
+  },
+  {
+   "sci": "Desmanthus illinoensis",
+   "common": "Illinois bundleflower",
+   "family": "Fabaceae",
+   "status": "native",
+   "added": true,
+   "year": 2024,
+   "beds": [
+    "CUT"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Lobelia inflata",
+   "common": "Indian tobacco",
+   "family": "Campanulaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "white",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "06-09-indian tobacco"
+  },
+  {
+   "sci": "Chasmanthium latifolium",
+   "common": "Indian woodoats",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Berberis thunbergii",
+   "common": "Japanese barberry",
+   "family": "Berberidaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    3
+   ],
+   "bloom_key": "03-11-japanese barberry"
+  },
+  {
+   "sci": "Prunus serrulata",
+   "common": "Japanese cherry",
+   "family": "Rosaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "pink",
+   "months": [
+    3
+   ],
+   "bloom_key": "03-11-japanese cherry"
+  },
+  {
+   "sci": "Lonicera japonica",
+   "common": "Japanese honeysuckle",
+   "family": "Caprifoliaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-japanese honeysuckle"
+  },
+  {
+   "sci": "Helianthus tuberosus",
+   "common": "Jerusalem artichoke",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Bryum sp.",
+   "common": "Joint-toothed moss",
+   "family": "Orthotrichaceae",
+   "status": "unknown",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Orthotrichaceae sp.",
+   "common": "Joint-toothed moss",
+   "family": "Orthotrichaceae",
+   "status": "unknown",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Raphanus raphanistrum",
+   "common": "Jointed Charlock",
+   "family": "Brassicaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "light yellow",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-jointed charlock"
+  },
+  {
+   "sci": "Poa pratensis",
+   "common": "Kentucky bluegrass",
+   "family": "Poaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Setaria parviflora",
+   "common": "Knotroot bristlegrass",
+   "family": "Poaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Coreopsis lanceolata",
+   "common": "Lance-leaf Coreopsis",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "CUT"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Hydrophyllum macrophyllum",
+   "common": "Large-leaf water leaf",
+   "family": "Hydrophyllaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "DWB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Eupatorium serotinum",
+   "common": "Late boneset",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "08-09-late boneset"
+  },
+  {
+   "sci": "Symphyotrichum patens",
+   "common": "Late purple aster",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "MDW"
+   ],
+   "color": "purple",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "08-09-late purple aster"
+  },
+  {
+   "sci": "Elephantopus carolinianus",
+   "common": "Leafy elephant's-foot",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2021,
+   "beds": [
+    "FDB"
+   ],
+   "color": "purple",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "07-09-leafy elephant's-foot"
+  },
+  {
+   "sci": "Microlejeunea sp.",
+   "common": "Leafy liverworts",
+   "family": "Lejeuneaceae",
+   "status": "unknown",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Mahonia bealei",
+   "common": "Leatherleaf mahonia",
+   "family": "Berberidaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "bloom_key": "02-09-leatherleaf mahonia"
+  },
+  {
+   "sci": "Monarda citriodora",
+   "common": "Lemon Mint",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Galium circaezans",
+   "common": "Licorice bedstraw",
+   "family": "Rubiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    5
+   ],
+   "bloom_key": "05-11-licorice bedstraw"
+  },
+  {
+   "sci": "Schizachyrium scoparium",
+   "common": "Little bluestem",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "CUT",
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Saururus cernuu",
+   "common": "Lizard's tail",
+   "family": "Saururaceae",
+   "status": "native",
+   "added": true,
+   "year": 2026,
+   "beds": [
+    "PRG"
+   ],
+   "color": "white",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Coreopsis auriculata",
+   "common": "Lobed coreopsis",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "SWB"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-lobed coreopsis"
+  },
+  {
+   "sci": "Polygonum cespitosum var. longisetum",
+   "common": "Low smartweed",
+   "family": "Polygonaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "pink",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "04-05-low smartweed"
+  },
+  {
+   "sci": "Salvia lyrata",
+   "common": "Lyreleaf sage",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "light purple",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-lyreleaf sage"
+  },
+  {
+   "sci": "Viburnum acerifolium",
+   "common": "Maple-leaf viburnum",
+   "family": "Caprifoliaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Helianthus occidentalis",
+   "common": "McDowell's sunflower",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    8,
+    9
+   ],
+   "bloom_key": "08-10-mcdowell's sunflower"
+  },
+  {
+   "sci": "Ranunculus acris",
+   "common": "Meadow buttercup",
+   "family": "Ranunculaceae",
+   "status": "mixed",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "light purple",
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "03-08-meadow buttercup"
+  },
+  {
+   "sci": "Mazus miquelii",
+   "common": "Miquel's mazus",
+   "family": "Mazaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "purple",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-miquel's mazus"
+  },
+  {
+   "sci": "Duchesnea indica",
+   "common": "Mock strawberry",
+   "family": "Rosaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "03-04-mock strawberry"
+  },
+  {
+   "sci": "Azolla caroliniana",
+   "common": "Mosquito Fern",
+   "family": "Azollaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "POND"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Clethra acuminata",
+   "common": "Mountain sweetpepperbush",
+   "family": "Clethraceae",
+   "status": "regional",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Cerastium fontanum",
+   "common": "Mouse-ear chickweed",
+   "family": "Caryophyllaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-mouse-ear chickweed"
+  },
+  {
+   "sci": "Rosa multiflora",
+   "common": "Multifora rose",
+   "family": "Rosaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-multifora rose"
+  },
+  {
+   "sci": "Helianthus angustifolius",
+   "common": "Narrowleaf sunflower",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "RG"
+   ],
+   "color": "yellow",
+   "months": [
+    9,
+    10
+   ],
+   "bloom_key": "09-10-narrowleaf sunflower"
+  },
+  {
+   "sci": "Muhlenbergia schreberi",
+   "common": "Nimblewill",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Chamaesyce nutans",
+   "common": "Nodding spurge",
+   "family": "Euphorbiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "red",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "06-08-nodding spurge"
+  },
+  {
+   "sci": "Quercus rubra",
+   "common": "Northern red oak",
+   "family": "Fagaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Lindera benzoin",
+   "common": "Northern spicebush",
+   "family": "Lauraceae",
+   "status": "native",
+   "added": true,
+   "year": 2021,
+   "beds": [
+    "RG",
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "bloom_key": "02-09-northern spicebush"
+  },
+  {
+   "sci": "Hydrangea quercifolia",
+   "common": "Oak-leaf hydrangea",
+   "family": "Hydrangeaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Physostegia virginiana",
+   "common": "Obedient plant",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "magenta",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-obedient plant"
+  },
+  {
+   "sci": "Rudbeckia fulgida",
+   "common": "Orange Coneflower",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Dactylis glomerata",
+   "common": "Orchard grass",
+   "family": "Poaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "green",
+   "months": [
+    5
+   ],
+   "bloom_key": "05-11-orchard grass"
+  },
+  {
+   "sci": "Celastrus orbiculatus",
+   "common": "Oriental bittersweet",
+   "family": "Celastraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-oriental bittersweet"
+  },
+  {
+   "sci": "Leucanthemum vulgare",
+   "common": "Oxeye daisy",
+   "family": "Asteraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "05-09-oxeye daisy"
+  },
+  {
+   "sci": "Chamaecrista fasciculata",
+   "common": "Partridge pea",
+   "family": "Fabaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Asimina triloba",
+   "common": "Pawpaw",
+   "family": "Annonaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Albizia julibrissin",
+   "common": "Persian silk tree",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "pink",
+   "months": [
+    6,
+    7
+   ],
+   "bloom_key": "06-10-persian silk tree"
+  },
+  {
+   "sci": "Erigeron philadelphicus",
+   "common": "Philadelphia fleabane",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-philadelphia fleabane"
+  },
+  {
+   "sci": "Pontederia cordata",
+   "common": "Pickerelweed",
+   "family": "Pontederiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2026,
+   "beds": [
+    "POND"
+   ],
+   "color": "white",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "06-08-pickerelweed"
+  },
+  {
+   "sci": "Cruciata pedemontana",
+   "common": "Piedmont bedstraw",
+   "family": "Rubiaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Aristolochia macrophylla",
+   "common": "Pipevine",
+   "family": "Aristolochiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Narcissus poeticus",
+   "common": "Poet's narcissus",
+   "family": "Amaryllidaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Heuchera richardsonii",
+   "common": "Prairie Alumroot",
+   "family": "Saxifragaceae",
+   "status": "regional",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "CUT"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Sporobolus heterolepis",
+   "common": "Prairie dropseed",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "CUT"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Sonchus asper",
+   "common": "Prickly sowthistle",
+   "family": "Asteraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "bloom_key": "04-09-prickly sowthistle"
+  },
+  {
+   "sci": "Paulownia tomentosa",
+   "common": "Princess tree",
+   "family": "Paulowniaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "purple",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-princess tree"
+  },
+  {
+   "sci": "Echinacea purpurea",
+   "common": "Purple coneflower",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "MDW",
+    "CUT",
+    "SWB"
+   ],
+   "color": "pink",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "06-09-purple coneflower"
+  },
+  {
+   "sci": "Passiflora incarnata",
+   "common": "Purple passionflower",
+   "family": "Passifloraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "purple",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "06-07-purple passionflower"
+  },
+  {
+   "sci": "Phacelia bipinnatifida",
+   "common": "Purple phacelia",
+   "family": "Boraginaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "DWB"
+   ],
+   "color": "purple",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-purple phacelia"
+  },
+  {
+   "sci": "Tridens flavus",
+   "common": "Purpletop tridens",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Daucus carota",
+   "common": "Queen Anne's lace",
+   "family": "Apiaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "white",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "05-09-queen anne's lace"
+  },
+  {
+   "sci": "Pseudognaphalium obtusifolium",
+   "common": "Rabbit tobacco",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [],
+   "color": "white",
+   "months": [
+    9,
+    10
+   ],
+   "bloom_key": "09-10-rabbit tobacco"
+  },
+  {
+   "sci": "Vulpia myuros",
+   "common": "Rattail fescue",
+   "family": "Poaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Botrychium virginianum",
+   "common": "Rattlesnake fern",
+   "family": "Ophioglossaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "PRUN"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Eryngium yuccifolium",
+   "common": "Rattlesnake master",
+   "family": "Apiaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "RG",
+    "SWB"
+   ],
+   "color": "green",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "06-08-rattlesnake master"
+  },
+  {
+   "sci": "Aronia arbutifolia",
+   "common": "Red chokeberry",
+   "family": "Rosaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "DWB"
+   ],
+   "color": "white",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-red chokeberry"
+  },
+  {
+   "sci": "Trifolium pratense",
+   "common": "Red clover",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "magenta",
+   "months": [
+    6,
+    7
+   ],
+   "bloom_key": "06-10-red clover"
+  },
+  {
+   "sci": "Aquilegia canadensis",
+   "common": "Red columbine",
+   "family": "Ranunculaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "RG",
+    "DWB",
+    "MDW"
+   ],
+   "color": "red",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-red columbine"
+  },
+  {
+   "sci": "Lamium purpureum",
+   "common": "Red deadnettle",
+   "family": "Lamiaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "magenta",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-red deadnettle"
+  },
+  {
+   "sci": "Acer rubrum",
+   "common": "Red maple",
+   "family": "Sapindaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "red",
+   "months": [
+    2,
+    3
+   ],
+   "bloom_key": "02-10-red maple"
+  },
+  {
+   "sci": "Ipomoea coccinea",
+   "common": "Red morning glory",
+   "family": "Convolvulaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "orange",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "04-06-red morning glory"
+  },
+  {
+   "sci": "Ceratodon purpureus",
+   "common": "Redshank moss",
+   "family": "Ditrichaceae",
+   "status": "regional",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Plantago lanceolata",
+   "common": "Ribwort plantain",
+   "family": "Plantaginaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "04-07-ribwort plantain"
+  },
+  {
+   "sci": "Solidago riddellii",
+   "common": "Riddell's goldenrod",
+   "family": "Asteraceae",
+   "status": "unknown",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Betula nigra",
+   "common": "River birch",
+   "family": "Betulaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Liatris aspera",
+   "common": "Rough blazing star",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "SWB"
+   ],
+   "color": "purple",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "07-08-rough blazing star"
+  },
+  {
+   "sci": "Smilax rotundifolia",
+   "common": "Roundleaf greenbrier",
+   "family": "Smilacaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Silene regia",
+   "common": "Royal Catchfly",
+   "family": "Caryophyllaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "CUT"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Sassafras albidum",
+   "common": "Sassafras",
+   "family": "Lauraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "yellow",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-sassafras"
+  },
+  {
+   "sci": "Smilax bona-nox",
+   "common": "Saw greenbrier",
+   "family": "Smilacaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Smilax glauca",
+   "common": "Sawbrier",
+   "family": "Smilacaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Monarda didyma",
+   "common": "Scarlet beebalm",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "RG"
+   ],
+   "color": "red",
+   "months": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "05-08-scarlet beebalm"
+  },
+  {
+   "sci": "Onoclea sensibilis",
+   "common": "Sensitive fern",
+   "family": "Dryopteridaceae",
+   "status": "native",
+   "added": true,
+   "year": 2021,
+   "beds": [
+    "FDB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Penstemon tenuis",
+   "common": "Sharpsepal beardtongue",
+   "family": "Plantaginaceae",
+   "status": "regional",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "purple",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-sharpsepal beardtongue"
+  },
+  {
+   "sci": "Rhus copallinum",
+   "common": "Shining sumac",
+   "family": "Anacardiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Kyllinga brevifolia",
+   "common": "Shortleaf spikesedge",
+   "family": "Cyperaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Juncus tenuis",
+   "common": "Slender path rush",
+   "family": "Juncaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ranunculus abortivus",
+   "common": "Small-flowered buttercup",
+   "family": "Ranunculaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-small-flowered buttercup"
+  },
+  {
+   "sci": "Aster laevis",
+   "common": "Smooth Aster",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Symphyotrichum laeve",
+   "common": "Smooth Blue Aster",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Oxydendrum arboreum",
+   "common": "Sourwood",
+   "family": "Ericaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "06-07-sourwood"
+  },
+  {
+   "sci": "Ophioglossum vulgatum",
+   "common": "Southern adder's tongue",
+   "family": "Ophioglossaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "PRUN"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Quercus falcata",
+   "common": "Southern red oak",
+   "family": "Fagaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Monarda punctata",
+   "common": "Spotted beebalm",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Polygonum persicaria",
+   "common": "Spotted ladysthumb",
+   "family": "Polygonaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "pink",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "04-05-spotted ladysthumb"
+  },
+  {
+   "sci": "Hypericum punctatum",
+   "common": "Spotted St Johnswort",
+   "family": "Hypericaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY",
+    "RG",
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    6,
+    7
+   ],
+   "bloom_key": "06-10-spotted st johnswort"
+  },
+  {
+   "sci": "Geum vernum",
+   "common": "Spring Avens",
+   "family": "Rosaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-spring avens"
+  },
+  {
+   "sci": "Hypericum sp.",
+   "common": "St Johnswort",
+   "family": "Hypericaceae",
+   "status": "unknown",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Tortula ruralis",
+   "common": "Star moss",
+   "family": "Pottiaceae",
+   "status": "regional",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ornithogalum sp.",
+   "common": "Star-of-Bethlehem",
+   "family": "Liliaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Cyperus strigosus",
+   "common": "Straw-colored flatsedge",
+   "family": "Cyperaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Euonymus americanus",
+   "common": "Strawberry bush",
+   "family": "Celastraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-strawberry bush"
+  },
+  {
+   "sci": "Acer saccharum",
+   "common": "Sugar maple",
+   "family": "Sapindaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Vitis aestivalis",
+   "common": "Summer grape",
+   "family": "Vitaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    5,
+    6
+   ],
+   "bloom_key": "05-10-summer grape"
+  },
+  {
+   "sci": "Ranunculus septentrionalis",
+   "common": "Swamp buttercup",
+   "family": "Ranunculaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "POND"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-swamp buttercup"
+  },
+  {
+   "sci": "Asclepias incarnata",
+   "common": "Swamp milkweed",
+   "family": "Apocynaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW",
+    "RG"
+   ],
+   "color": "pink",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "06-09-swamp milkweed"
+  },
+  {
+   "sci": "Anthoxanthum odoratum",
+   "common": "Sweet vernal grass",
+   "family": "Poaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "green",
+   "months": [
+    4
+   ],
+   "bloom_key": "04-11-sweet vernal grass"
+  },
+  {
+   "sci": "Liquidambar styraciflua",
+   "common": "Sweetgum",
+   "family": "Hamamelidaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Panicum virgatum",
+   "common": "Switchgrass",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Vernonia gigantea",
+   "common": "Tall Ironweed",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "magenta",
+   "months": [
+    8,
+    9
+   ],
+   "bloom_key": "08-10-tall ironweed"
+  },
+  {
+   "sci": "Thalictrum pubescens",
+   "common": "Tall meadow-rue",
+   "family": "Ranunculaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    6,
+    7
+   ],
+   "bloom_key": "06-10-tall meadow-rue"
+  },
+  {
+   "sci": "Veronica serpyllifolia",
+   "common": "Thyme-leaved speedwell",
+   "family": "Plantaginaceae",
+   "status": "mixed",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-thyme-leaved speedwell"
+  },
+  {
+   "sci": "Houstonia pusilla",
+   "common": "Tiny bluet",
+   "family": "Rubiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "indigo",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-tiny bluet"
+  },
+  {
+   "sci": "Lespedeza procumbens",
+   "common": "Trailing lespodeza",
+   "family": "Fabaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ailanthus altissima",
+   "common": "Tree-of-heaven",
+   "family": "Simaroubaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    6
+   ],
+   "bloom_key": "06-11-tree-of-heaven"
+  },
+  {
+   "sci": "Erythronium sp.",
+   "common": "Trout lily",
+   "family": "Liliaceae",
+   "status": "unknown",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "yellow",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-trout lily"
+  },
+  {
+   "sci": "Liriodendron tulipifera",
+   "common": "Tuliptree",
+   "family": "Magnoliaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "WLS"
+   ],
+   "color": "yellow",
+   "months": [
+    4,
+    5
+   ],
+   "bloom_key": "04-10-tuliptree"
+  },
+  {
+   "sci": "Cardamine diphylla",
+   "common": "Two-leaved toothwort",
+   "family": "Brassicaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "DWB"
+   ],
+   "color": "white",
+   "months": [
+    3,
+    4
+   ],
+   "bloom_key": "03-10-two-leaved toothwort"
+  },
+  {
+   "sci": "Agrostis perennans",
+   "common": "Upland Bentgrass",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Dichanthelium sp.",
+   "common": "Velvet panicum",
+   "family": "Poaceae",
+   "status": "unknown",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Verbena sp.",
+   "common": "Vervain",
+   "family": "Verbenaceae",
+   "status": "unknown",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Diodia virginiana",
+   "common": "Virginia buttonweed",
+   "family": "Rubiaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "white",
+   "months": [
+    7,
+    8
+   ],
+   "bloom_key": "07-10-virginia buttonweed"
+  },
+  {
+   "sci": "Tradescantia virginiana",
+   "common": "Virginia spiderwort",
+   "family": "Commelinaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "purple",
+   "months": [
+    5,
+    6
+   ],
+   "bloom_key": "05-10-virginia spiderwort"
+  },
+  {
+   "sci": "Elymus virginicus",
+   "common": "Virginia wild rye",
+   "family": "Poaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Geum canadense",
+   "common": "White avens",
+   "family": "Rosaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "white",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "05-09-white avens"
+  },
+  {
+   "sci": "Trifolium repens",
+   "common": "White clover",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "04-08-white clover"
+  },
+  {
+   "sci": "Pycnanthemum albescens",
+   "common": "White mountainmint",
+   "family": "Lamiaceae",
+   "status": "unknown",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "RG"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Quercus alba",
+   "common": "White oak",
+   "family": "Fagaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ageratina altissima var. altissima",
+   "common": "White Snakeroot",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Melilotus officinalis",
+   "common": "White sweetclover",
+   "family": "Fabaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Eurybia divaricata",
+   "common": "White wood aster",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "DWB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Monarda fistulosa",
+   "common": "Wild bergamot",
+   "family": "Lamiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2022,
+   "beds": [
+    "MDW",
+    "CUT",
+    "SWB"
+   ],
+   "color": "light purple",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "05-09-wild bergamot"
+  },
+  {
+   "sci": "Cynoglossum virginianum",
+   "common": "Wild comfrey",
+   "family": "Boraginaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "FDB",
+    "DWB"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Allium vineale",
+   "common": "Wild garlic",
+   "family": "Amaryllidaceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "light purple",
+   "months": [
+    6
+   ],
+   "bloom_key": "06-11-wild garlic"
+  },
+  {
+   "sci": "Geranium maculatum",
+   "common": "Wild geranium",
+   "family": "Geraniaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "WCB"
+   ],
+   "color": "light purple",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-wild geranium"
+  },
+  {
+   "sci": "Ruellia humilis",
+   "common": "Wild petunia",
+   "family": "Acanthaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "MDW",
+    "SWB"
+   ],
+   "color": "purple",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "bloom_key": "07-09-wild petunia"
+  },
+  {
+   "sci": "Quercus phellos",
+   "common": "Willow oak",
+   "family": "Fagaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Ulmus alata",
+   "common": "Winged elm",
+   "family": "Ulmaceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "BY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Verbesina alternifolia",
+   "common": "Wingstem",
+   "family": "Asteraceae",
+   "status": "native",
+   "added": true,
+   "year": 2021,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "bloom_key": "08-09-wingstem"
+  },
+  {
+   "sci": "Ilex verticillata",
+   "common": "Winterberry holly",
+   "family": "Aquifoliaceae",
+   "status": "native",
+   "added": true,
+   "year": null,
+   "beds": [
+    "DWB"
+   ],
+   "color": "white",
+   "months": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "bloom_key": "04-08-winterberry holly"
+  },
+  {
+   "sci": "Euonymus fortunei",
+   "common": "Wintercreeper",
+   "family": "Celastraceae",
+   "status": "introduced",
+   "added": false,
+   "year": null,
+   "beds": [],
+   "color": "white",
+   "months": [
+    7
+   ],
+   "bloom_key": "07-11-wintercreeper"
+  },
+  {
+   "sci": "Luzula sp.",
+   "common": "Woodrush",
+   "family": "Juncaceae",
+   "status": "unknown",
+   "added": false,
+   "year": null,
+   "beds": [
+    "FY"
+   ],
+   "color": "",
+   "months": [],
+   "bloom_key": ""
+  },
+  {
+   "sci": "Passiflora lutea",
+   "common": "Yellow passionflower",
+   "family": "Passifloraceae",
+   "status": "native",
+   "added": false,
+   "year": null,
+   "beds": [
+    "MDW"
+   ],
+   "color": "yellow",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "bloom_key": "06-09-yellow passionflower"
+  },
+  {
+   "sci": "Trillium luteum",
+   "common": "Yellow wakerobin",
+   "family": "Melanthiaceae",
+   "status": "native",
+   "added": true,
+   "year": 2023,
+   "beds": [
+    "PRUN",
+    "WCB"
+   ],
+   "color": "yellow",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "bloom_key": "03-09-yellow wakerobin"
+  }
+ ]
+}
